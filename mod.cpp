@@ -1,10 +1,10 @@
 name = "Geb's Plants";
 dir = "gebsplants";
-overview = "Geb's Plants: 30 garden crops including wild ginseng for DayZ";
+overview = "Geb's Plants: 52 garden crops including wild ginseng for DayZ";
 credits = "Geb";
 author = "Geb";
 authorID = "0";
-version = "2.0.0";
+version = "2.0.1";
 picture = "gebsplants/data/logo.paa";				// picture in expanded description
 logoSmall = "gebsplants/data/logo.paa";				// icon next to mod name when description is not expanded
 logo = "gebsplants/data/logo.paa";					// logo below game menu

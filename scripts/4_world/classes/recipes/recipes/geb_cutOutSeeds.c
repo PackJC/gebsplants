@@ -1519,6 +1519,1076 @@ class geb_CutOutGinsengSeeds extends CutOutSeeds
 	}
 };
 
+class geb_PickCottonSeeds extends RecipeBase
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_PickSeeds";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_CottonBolls");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_CottonSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 8;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_ThreshFlax extends RecipeBase
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_Thresh";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_FlaxStraw");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_FlaxSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 10;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_CutOutCayenneSeeds extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_cutoutseeds0";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_CayennePeppers");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_CayenneSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 8;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_CutRhubarbLeaves extends RecipeBase
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_CutOffLeaves";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_Specialty = 0.01;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_Rhubarb");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -0.5;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		m_IngredientUseSoftSkills[1] = true;
+		AddResult("geb_RhubarbStalks");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = -1;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -2;	// at your feet, as vanilla's
+		m_ResultUseSoftSkills[0] = false;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+
+	override bool CanDo(ItemBase ingredients[], PlayerBase player)
+	{
+		Edible_Base whole = Edible_Base.Cast(ingredients[0]);
+		return whole && whole.GetFoodStageType() == FoodStageType.RAW;
+	}
+
+	override void Do(ItemBase ingredients[], PlayerBase player, array<ItemBase> results, float specialty_weight)
+	{
+		Edible_Base whole = Edible_Base.Cast(ingredients[0]);
+		Edible_Base peeled = Edible_Base.Cast(results[0]);
+		if (!whole || !peeled)
+			return;
+		MiscGameplayFunctions.TransferItemProperties(whole, peeled, true, true, true, true);	// all but quantity
+		peeled.SetQuantityNormalized(whole.GetQuantity() / whole.GetQuantityMax());
+		peeled.TransferFoodStage(whole);	// still raw, and as near rotting as it was
+	}
+};
+
+class geb_ThreshBuckwheat extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_Thresh";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_Buckwheat");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_BuckwheatSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 10;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_CutSugarCaneSetts extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_CutSetts";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_SugarCane");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_SugarCaneSetts");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 4;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_CutOutWinterSquashSeeds extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_cutoutseeds0";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_WinterSquash");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_WinterSquashSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 12;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_CutOutGourdSeeds extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_cutoutseeds0";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_BottleGourd");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_GourdSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 10;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_ThreshOats extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_Thresh";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_Oats");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_OatSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 10;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_CutHorseradishCuttings extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_CutRootCuttings";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_Horseradish");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_HorseradishCuttings");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 4;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_CutOutEggplantSeeds extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_cutoutseeds0";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_Eggplant");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_EggplantSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 8;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_ShellBlackEyedPeas extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_Shell";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_BlackEyedPeas");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_BlackEyedPeaSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 6;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_ShellLimaBeans extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_Shell";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_LimaBeans");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_LimaBeanSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 6;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_CutSunchokeSeedPieces extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_CutSeedPieces";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_Sunchokes");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_SunchokeSeedPieces");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 4;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_StripDillSeeds extends CutOutSeeds
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_StripSeeds";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 1;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_Dill");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		AddResult("geb_DillSeeds");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 10;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -1;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
 // Tobacco: tying hands and baling the cured leaf. Generated by tools/crops/config_crops.py.
 
 class geb_TieTobaccoHand extends RecipeBase
@@ -1807,5 +2877,168 @@ class geb_LightJoint extends RecipeBase
 		TurnItemIntoItemLambda lambda = new TurnItemIntoItemLambda(ingredients[0], "geb_JointLit", player);
 		lambda.SetTransferParams(true, true, true, true);
 		MiscGameplayFunctions.TurnItemIntoItemEx(player, lambda);
+	}
+};
+
+// Fibre crops: twisting cotton into rags and flax into rope. Generated by tools/crops/config_crops.py.
+
+class geb_TwistCottonRags extends RecipeBase
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_TwistRags";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 3;
+		m_Specialty = 0.02;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_CottonBolls");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "geb_CottonBolls");
+		m_IngredientAddHealth[1] = 0;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = true;
+		m_IngredientUseSoftSkills[1] = false;
+		AddResult("Rag");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 2;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = -2;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -2;
+		m_ResultUseSoftSkills[0] = false;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+class geb_TwistFlaxRope extends RecipeBase
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_TwistRope";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 3;
+		m_Specialty = 0.02;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_FlaxStraw");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "geb_FlaxStraw");
+		m_IngredientAddHealth[1] = 0;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = true;
+		m_IngredientUseSoftSkills[1] = false;
+		AddResult("Rope");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 1;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = -2;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -2;
+		m_ResultUseSoftSkills[0] = false;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+};
+
+// The gourd canteen: a dried bottle gourd hollowed out with a blade. Generated by tools/crops/config_crops.py.
+
+class geb_HollowGourd extends RecipeBase
+{
+	override void Init()
+	{
+		m_Name = "#STR_geb_HollowGourd";
+		m_IsInstaRecipe = false;
+		m_AnimationLength = 3;
+		m_Specialty = 0.02;
+		m_MinDamageIngredient[0] = -1;
+		m_MaxDamageIngredient[0] = 3;
+		m_MinQuantityIngredient[0] = -1;
+		m_MaxQuantityIngredient[0] = -1;
+		m_MinDamageIngredient[1] = -1;
+		m_MaxDamageIngredient[1] = 3;
+		m_MinQuantityIngredient[1] = -1;
+		m_MaxQuantityIngredient[1] = -1;
+		InsertIngredient(0, "geb_BottleGourd");
+		m_IngredientAddHealth[0] = 0;
+		m_IngredientSetHealth[0] = -1;
+		m_IngredientAddQuantity[0] = 0;
+		m_IngredientDestroy[0] = true;
+		m_IngredientUseSoftSkills[0] = false;
+		InsertIngredient(1, "Sickle");
+		InsertIngredient(1, "KukriKnife");
+		InsertIngredient(1, "FangeKnife");
+		InsertIngredient(1, "Hacksaw");
+		InsertIngredient(1, "HandSaw");
+		InsertIngredient(1, "KitchenKnife");
+		InsertIngredient(1, "SteakKnife");
+		InsertIngredient(1, "StoneKnife");
+		InsertIngredient(1, "Cleaver");
+		InsertIngredient(1, "CombatKnife");
+		InsertIngredient(1, "Jambiya");
+		InsertIngredient(1, "HuntingKnife");
+		InsertIngredient(1, "Machete");
+		InsertIngredient(1, "CrudeMachete");
+		InsertIngredient(1, "OrientalMachete");
+		InsertIngredient(1, "WoodAxe");
+		InsertIngredient(1, "Hatchet");
+		InsertIngredient(1, "FirefighterAxe");
+		InsertIngredient(1, "Sword");
+		InsertIngredient(1, "AK_Bayonet");
+		InsertIngredient(1, "M9A1_Bayonet");
+		InsertIngredient(1, "Mosin_Bayonet");
+		InsertIngredient(1, "SKS_Bayonet");
+		InsertIngredient(1, "BoneKnife");
+		InsertIngredient(1, "Scimitar");
+		InsertIngredient(1, "DonerKnife");
+		InsertIngredient(1, "BrickTrowel");
+		InsertIngredient(1, "Akinaka");
+		InsertIngredient(1, "geb_BlueFishKnife");
+		InsertIngredient(1, "geb_OrangeFishKnife");
+		InsertIngredient(1, "geb_GreenFishKnife");
+		InsertIngredient(1, "geb_YellowFishKnife");
+		InsertIngredient(1, "geb_RedFishKnife");
+		InsertIngredient(1, "geb_PurpleFishKnife");
+		m_IngredientAddHealth[1] = -1;
+		m_IngredientSetHealth[1] = -1;
+		m_IngredientAddQuantity[1] = 0;
+		m_IngredientDestroy[1] = false;
+		m_IngredientUseSoftSkills[1] = true;
+		AddResult("geb_GourdCanteen");
+		m_ResultSetFullQuantity[0] = false;
+		m_ResultSetQuantity[0] = 0;
+		m_ResultSetHealth[0] = -1;
+		m_ResultInheritsHealth[0] = 0;
+		m_ResultInheritsColor[0] = -1;
+		m_ResultToInventory[0] = -2;
+		m_ResultUseSoftSkills[0] = false;
+		m_ResultReplacesIngredient[0] = -1;
+	}
+
+	override bool CanDo(ItemBase ingredients[], PlayerBase player)
+	{
+		Edible_Base gourd = Edible_Base.Cast(ingredients[0]);
+		return gourd && gourd.GetFoodStageType() == FoodStageType.DRIED;
 	}
 };

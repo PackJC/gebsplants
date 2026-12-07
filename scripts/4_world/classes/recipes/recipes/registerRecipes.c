@@ -33,13 +33,31 @@ modded class PluginRecipesManager
 		RegisterRecipe(new geb_ThreshSorghum);
 		RegisterRecipe(new geb_CutOutSunflowerSeeds);
 		RegisterRecipe(new geb_CutOutGinsengSeeds);
+		RegisterRecipe(new geb_PickCottonSeeds);
+		RegisterRecipe(new geb_ThreshFlax);
+		RegisterRecipe(new geb_CutOutCayenneSeeds);
+		RegisterRecipe(new geb_ThreshBuckwheat);
+		RegisterRecipe(new geb_CutSugarCaneSetts);
+		RegisterRecipe(new geb_CutOutWinterSquashSeeds);
+		RegisterRecipe(new geb_CutOutGourdSeeds);
+		RegisterRecipe(new geb_ThreshOats);
+		RegisterRecipe(new geb_CutHorseradishCuttings);
+		RegisterRecipe(new geb_CutOutEggplantSeeds);
+		RegisterRecipe(new geb_ShellBlackEyedPeas);
+		RegisterRecipe(new geb_ShellLimaBeans);
+		RegisterRecipe(new geb_CutSunchokeSeedPieces);
+		RegisterRecipe(new geb_StripDillSeeds);
 		RegisterRecipe(new geb_PeelSweetPotato);
+		RegisterRecipe(new geb_CutRhubarbLeaves);
 		RegisterRecipe(new geb_TieTobaccoHand);
 		RegisterRecipe(new geb_AddLeavesToTobaccoHand);
 		RegisterRecipe(new geb_StartTobaccoBale);
 		RegisterRecipe(new geb_AddToTobaccoBale);
 		RegisterRecipe(new geb_RollJoint);
 		RegisterRecipe(new geb_LightJoint);
+		RegisterRecipe(new geb_TwistCottonRags);
+		RegisterRecipe(new geb_TwistFlaxRope);
+		RegisterRecipe(new geb_HollowGourd);
 		//Garden crops end
 	}
 };

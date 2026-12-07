@@ -91,7 +91,12 @@ class geb_GebsPlantsFiles
 			"geb_PeaSeedsPack", "geb_PeanutSeedsPack", "geb_PoppySeedsPack", "geb_RadishSeedsPack",
 			"geb_GarlicClovesPack", "geb_SorghumSeedsPack", "geb_StrawberrySeedsPack", "geb_SunflowerSeedsPack",
 			"geb_CornSeedsPack", "geb_SweetPotatoSeedPiecesPack", "geb_TobaccoSeedsPack", "geb_TurnipSeedsPack",
-			"geb_WatermelonSeedsPack", "geb_YellowSquashSeedsPack"
+			"geb_WatermelonSeedsPack", "geb_YellowSquashSeedsPack", "geb_CottonSeedsPack", "geb_FlaxSeedsPack",
+			"geb_CayenneSeedsPack", "geb_RhubarbCrownsPack", "geb_BuckwheatSeedsPack", "geb_SugarCaneSettsPack",
+			"geb_WinterSquashSeedsPack", "geb_GourdSeedsPack", "geb_OatSeedsPack", "geb_LettuceSeedsPack",
+			"geb_SpinachSeedsPack", "geb_KaleSeedsPack", "geb_BroccoliSeedsPack", "geb_CauliflowerSeedsPack",
+			"geb_KohlrabiSeedsPack", "geb_ParsnipSeedsPack", "geb_HorseradishCuttingsPack", "geb_EggplantSeedsPack",
+			"geb_BlackEyedPeaSeedsPack", "geb_LimaBeanSeedsPack", "geb_SunchokeSeedPiecesPack", "geb_DillSeedsPack"
 		};
 		return names;
 	}
@@ -105,7 +110,7 @@ class geb_GebsPlantsFiles
 		return names;
 	}
 
-	// Harvests, slices, the peeled sweet potato, tobacco and joints
+	// Harvests, slices, the peeled sweet potato and rhubarb stalks, tobacco, joints and the gourd canteen
 	protected TStringArray GetCrops()
 	{
 		TStringArray names = {
@@ -117,7 +122,14 @@ class geb_GebsPlantsFiles
 			"geb_Onion", "geb_PeaPods", "geb_Peanuts", "geb_PoleBeans",
 			"geb_PoppyPod", "geb_Radishes", "geb_Sorghum", "geb_Strawberries",
 			"geb_SunflowerHead", "geb_SweetPotato", "geb_SweetPotatoPeeled", "geb_TobaccoBale",
-			"geb_Turnip", "geb_Watermelon", "geb_WatermelonSlice", "geb_YellowSquash"
+			"geb_Turnip", "geb_Watermelon", "geb_WatermelonSlice", "geb_YellowSquash",
+			"geb_CottonBolls", "geb_FlaxStraw", "geb_CayennePeppers", "geb_Rhubarb",
+			"geb_RhubarbStalks", "geb_Buckwheat", "geb_SugarCane",
+			"geb_WinterSquash", "geb_BottleGourd", "geb_Oats", "geb_Lettuce",
+			"geb_Spinach", "geb_Kale", "geb_Broccoli", "geb_Cauliflower",
+			"geb_Kohlrabi", "geb_Parsnip", "geb_Horseradish", "geb_Eggplant",
+			"geb_BlackEyedPeas", "geb_LimaBeans", "geb_Sunchokes", "geb_Dill",
+			"geb_GourdCanteen"
 		};
 		return names;
 	}
@@ -133,7 +145,12 @@ class geb_GebsPlantsFiles
 			"geb_OkraSeeds", "geb_OnionSeeds", "geb_PoleBeanSeeds", "geb_PoppySeeds",
 			"geb_RadishSeeds", "geb_PeanutSeeds", "geb_SorghumSeeds", "geb_YellowSquashSeeds",
 			"geb_StrawberrySeeds", "geb_SunflowerSeeds", "geb_SweetPotatoSeedPieces", "geb_TobaccoSeeds",
-			"geb_TurnipSeeds", "geb_WatermelonSeeds"
+			"geb_TurnipSeeds", "geb_WatermelonSeeds", "geb_CottonSeeds", "geb_FlaxSeeds",
+			"geb_CayenneSeeds", "geb_RhubarbCrowns", "geb_BuckwheatSeeds", "geb_SugarCaneSetts",
+			"geb_WinterSquashSeeds", "geb_GourdSeeds", "geb_OatSeeds", "geb_LettuceSeeds",
+			"geb_SpinachSeeds", "geb_KaleSeeds", "geb_BroccoliSeeds", "geb_CauliflowerSeeds",
+			"geb_KohlrabiSeeds", "geb_ParsnipSeeds", "geb_HorseradishCuttings", "geb_EggplantSeeds",
+			"geb_BlackEyedPeaSeeds", "geb_LimaBeanSeeds", "geb_SunchokeSeedPieces", "geb_DillSeeds"
 		};
 		return names;
 	}
@@ -149,7 +166,12 @@ class geb_GebsPlantsFiles
 			"geb_Plant_Onion", "geb_Plant_Peas", "geb_Plant_Peanuts", "geb_Plant_PoleBeans",
 			"geb_Plant_Poppy", "geb_Plant_Radish", "geb_Plant_Sorghum", "geb_Plant_Strawberries",
 			"geb_Plant_Sunflower", "geb_Plant_SweetPotato", "geb_Plant_Tobacco", "geb_Plant_Turnip",
-			"geb_Plant_Watermelon", "geb_Plant_YellowSquash"
+			"geb_Plant_Watermelon", "geb_Plant_YellowSquash", "geb_Plant_Cotton", "geb_Plant_Flax",
+			"geb_Plant_Cayenne", "geb_Plant_Rhubarb", "geb_Plant_Buckwheat", "geb_Plant_SugarCane",
+			"geb_Plant_WinterSquash", "geb_Plant_Gourd", "geb_Plant_Oats", "geb_Plant_Lettuce",
+			"geb_Plant_Spinach", "geb_Plant_Kale", "geb_Plant_Broccoli", "geb_Plant_Cauliflower",
+			"geb_Plant_Kohlrabi", "geb_Plant_Parsnip", "geb_Plant_Horseradish", "geb_Plant_Eggplant",
+			"geb_Plant_BlackEyedPeas", "geb_Plant_LimaBeans", "geb_Plant_Sunchoke", "geb_Plant_Dill"
 		};
 		return names;
 	}
@@ -223,7 +245,7 @@ class geb_GebsPlantsFiles
 		return found == FileStamp();
 	}
 
-	// "2.0.0": the mod version
+	// "2.0.1": the mod version
 	protected string FileStamp()
 	{
 		return VERSION_GEBSPLANTS;

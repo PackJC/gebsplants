@@ -1,5 +1,26 @@
 # Changelog
 
+## 2.0.1
+
+Server owners: the economy files in `$profile:Gebs/mpmissions/` are rewritten on this update: the 22 new crops' seed packets join the farm loot (nominal 4, min 2, like the others), and their harvests, seeds and plants are new types, as is the gourd canteen (crafted only). If you edited the files, copy your changes over again.
+
+### Added
+- **Cotton**, the 31st crop: a bush about a metre tall on a reddish stem, its broad, lobed leaves, cream flowers that turn pink and green bolls that burst into white locks of lint. Pick the seed cotton; pick the seeds out with a blade to sow them, or **twist two handfuls into rags** (vanilla's rags, which bandage).
+- **Flax**: slender stems a little under a metre tall, sky-blue flowers, then round bolls that ripen gold with the straw. Pull the bundle; thresh it with a blade for flaxseed, or **twist two bundles into rope** (vanilla's rope).
+- **Cayenne peppers**: a pepper bush, on vanilla's own pepper leaves, hung with long, thin pods that ripen from green to red. Eat them fresh, cook them or dry them to keep; a blade cuts the seeds out.
+- **Rhubarb**: a rosette of huge, crinkled leaves on thick red stalks, planted from crowns. Pulled with its leaves on it is **poisonous** (the leaves, raw or cooked); cut the leaves off with a blade and the stalks are sour raw, good stewed or baked.
+- **Buckwheat**, quick to ripen: reddish branching stems, heart-shaped leaves, clusters of small white flowers and dark, three-cornered seeds. Hard going raw; boiled, the groats make kasha. Thresh it with a blade for seed.
+- **Sugar cane**, slow to ripen: a clump of thick, jointed canes two metres tall with long, arching leaves. Chew the cut cane for its sugar; cut it into setts with a blade to plant more.
+- **Butternut squash**, a winter squash: a running vine with big, soft leaves and orange-yellow flowers, three long butternuts lying along it. It keeps a long time; bake it or boil it, and a blade cuts out the seeds.
+- **Bottle gourd**: a running vine with pale green leaves, white flowers and two bottle-shaped gourds. Young, it cooks like a squash. **Dry it in the smoke** (the smoking slots of an oven, a closed barrel stove or an indoor fireplace, like tobacco) until it turns hard and tan, then **hollow it out with a blade into a Gourd Canteen**: a water bottle like vanilla's canteen, stoppered with a whittled plug and slung on a cord, worn on the belt. Fill it at a well, a pump or a pond.
+- **Oats**: a clump of strap leaves and stalks topped with open, drooping sprays that ripen gold. Hard going raw; boiled, they make porridge. Thresh the sheaf with a blade for seed.
+- **Leafy greens: lettuce, spinach and kale.** A soft butterhead lettuce in a rosette of ruffled leaves, quick to ripen; a low rosette of dark spinach (four bunches a plant); and tall curly kale (six bunches a plant, the slowest of the three).
+- **Broccoli and cauliflower**: big blue-green brassica plants round a green broccoli head or a white cauliflower curd, cut whole.
+- **Eggplant**: a branching bush with broad, soft leaves and lilac flowers, hung with three glossy purple fruits. A blade cuts out the seeds.
+- **Eastern European staples: kohlrabi, dill, horseradish and parsnips.** Kohlrabi swells into a pale green globe on the stem among its leaves; dill grows tall and feathery and flowers in flat yellow umbels (pull the bunch; strip the seeds with a blade); horseradish is a clump of long, wavy leaves over a thick, fiery root, eaten in small bites or cooked, and cut into root cuttings with a blade to plant more; parsnips are sweet, cream-white roots under a fern-like top.
+- **Appalachian: black-eyed peas, lima beans and sunchokes.** Black-eyed peas and lima beans climb poles like the pole beans, black-eyed peas hanging long, slim pods and lima beans broad, flat ones; shell either with a blade for seed. Raw lima beans make you sick: cook them. Sunchokes (Jerusalem artichokes) grow into tall stalks topped with yellow daisies over a handful of knobbly tubers; cut them into seed pieces with a blade.
+- Each comes with its own seed packet (rhubarb crowns, sugar cane setts, horseradish root cuttings and sunchoke seed pieces in theirs), its growth stages in the garden plot and its page in Geb's Garden Guide, which now covers all 52 crops.
+
 ## 2.0.0
 
 Server owners: the economy files change in this update (the Garden Guide's type, ginseng's lifetime, the opium poppy's, coca's and cannabis's seed packets and classes, the peeled sweet potato and the joints), so on the first start the server rewrites `gebsplants-types.xml`, `gebsplants-events-children.xml` and `gebsplants-cfgeconomycore.xml` in `$profile:Gebs/mpmissions/`. Copy the new `gebsplants-types.xml` into `mpmissions/<your mission>/gebsplants/` again, and redo any edits you made to the old files.
