@@ -1270,6 +1270,663 @@ class geb_Dill : Edible_Base
 	}
 };
 
+class geb_CeleriacSeeds : SeedBase {};
+class geb_CeleriacSeedsPack : SeedPackBase {};
+class geb_Plant_Celeriac : PlantBase
+{
+	void geb_Plant_Celeriac()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_Celeriac : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_SorrelSeeds : SeedBase {};
+class geb_SorrelSeedsPack : SeedPackBase {};
+class geb_Plant_Sorrel : PlantBase
+{
+	void geb_Plant_Sorrel()
+	{
+		m_FullMaturityTime = 1100;
+	}
+};
+class geb_Sorrel : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_CarawaySeeds : SeedBase {};
+class geb_CarawaySeedsPack : SeedPackBase {};
+class geb_Plant_Caraway : PlantBase
+{
+	void geb_Plant_Caraway()
+	{
+		m_FullMaturityTime = 2250;
+	}
+};
+class geb_Caraway : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_LovageSeeds : SeedBase {};
+class geb_LovageSeedsPack : SeedPackBase {};
+class geb_Plant_Lovage : PlantBase
+{
+	void geb_Plant_Lovage()
+	{
+		m_FullMaturityTime = 2250;
+	}
+};
+class geb_Lovage : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_FavaBeanSeeds : SeedBase {};
+class geb_FavaBeanSeedsPack : SeedPackBase {};
+class geb_Plant_FavaBeans : PlantBase
+{
+	void geb_Plant_FavaBeans()
+	{
+		m_FullMaturityTime = 2250;
+	}
+};
+class geb_FavaBeans : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_RedCabbageSeeds : SeedBase {};
+class geb_RedCabbageSeedsPack : SeedPackBase {};
+class geb_Plant_RedCabbage : PlantBase
+{
+	void geb_Plant_RedCabbage()
+	{
+		m_FullMaturityTime = 2250;
+	}
+};
+class geb_RedCabbage : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_GooseberrySeeds : SeedBase {};
+class geb_GooseberrySeedsPack : SeedPackBase {};
+class geb_Plant_Gooseberries : PlantBase
+{
+	void geb_Plant_Gooseberries()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_Gooseberries : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_CurrantSeeds : SeedBase {};
+class geb_CurrantSeedsPack : SeedPackBase {};
+class geb_Plant_Currants : PlantBase
+{
+	void geb_Plant_Currants()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_RedCurrants : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_CushawSeeds : SeedBase {};
+class geb_CushawSeedsPack : SeedPackBase {};
+class geb_Plant_Cushaw : PlantBase
+{
+	void geb_Plant_Cushaw()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_Cushaw : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_MustardSeeds : SeedBase {};
+class geb_MustardSeedsPack : SeedPackBase {};
+class geb_Plant_Mustard : PlantBase
+{
+	void geb_Plant_Mustard()
+	{
+		m_FullMaturityTime = 1100;
+	}
+};
+class geb_MustardGreens : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_CreasySeeds : SeedBase {};
+class geb_CreasySeedsPack : SeedPackBase {};
+class geb_Plant_Creasy : PlantBase
+{
+	void geb_Plant_Creasy()
+	{
+		m_FullMaturityTime = 1100;
+	}
+};
+class geb_CreasyGreens : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_PopcornSeeds : SeedBase {};
+class geb_PopcornSeedsPack : SeedPackBase {};
+class geb_Plant_Popcorn : PlantBase
+{
+	void geb_Plant_Popcorn()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_Popcorn : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_MuscadineSeeds : SeedBase {};
+class geb_MuscadineSeedsPack : SeedPackBase {};
+class geb_Plant_Muscadine : PlantBase
+{
+	void geb_Plant_Muscadine()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_Muscadines : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_CelerySeeds : SeedBase {};
+class geb_CelerySeedsPack : SeedPackBase {};
+class geb_Plant_Celery : PlantBase
+{
+	void geb_Plant_Celery()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_Celery : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_ChardSeeds : SeedBase {};
+class geb_ChardSeedsPack : SeedPackBase {};
+class geb_Plant_Chard : PlantBase
+{
+	void geb_Plant_Chard()
+	{
+		m_FullMaturityTime = 1650;
+	}
+};
+class geb_SwissChard : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_BrusselsSproutSeeds : SeedBase {};
+class geb_BrusselsSproutSeedsPack : SeedPackBase {};
+class geb_Plant_BrusselsSprouts : PlantBase
+{
+	void geb_Plant_BrusselsSprouts()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_BrusselsSprouts : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_ShallotSets : SeedBase {};
+class geb_ShallotSetsPack : SeedPackBase {};
+class geb_Plant_Shallots : PlantBase
+{
+	void geb_Plant_Shallots()
+	{
+		m_FullMaturityTime = 2250;
+	}
+};
+class geb_Shallots : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_ChiveSeeds : SeedBase {};
+class geb_ChiveSeedsPack : SeedPackBase {};
+class geb_Plant_Chives : PlantBase
+{
+	void geb_Plant_Chives()
+	{
+		m_FullMaturityTime = 1650;
+	}
+};
+class geb_Chives : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_ParsleySeeds : SeedBase {};
+class geb_ParsleySeedsPack : SeedPackBase {};
+class geb_Plant_Parsley : PlantBase
+{
+	void geb_Plant_Parsley()
+	{
+		m_FullMaturityTime = 1650;
+	}
+};
+class geb_Parsley : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_BasilSeeds : SeedBase {};
+class geb_BasilSeedsPack : SeedPackBase {};
+class geb_Plant_Basil : PlantBase
+{
+	void geb_Plant_Basil()
+	{
+		m_FullMaturityTime = 1650;
+	}
+};
+class geb_Basil : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_MintSeeds : SeedBase {};
+class geb_MintSeedsPack : SeedPackBase {};
+class geb_Plant_Mint : PlantBase
+{
+	void geb_Plant_Mint()
+	{
+		m_FullMaturityTime = 1650;
+	}
+};
+class geb_Mint : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_SoybeanSeeds : SeedBase {};
+class geb_SoybeanSeedsPack : SeedPackBase {};
+class geb_Plant_Soybeans : PlantBase
+{
+	void geb_Plant_Soybeans()
+	{
+		m_FullMaturityTime = 2250;
+	}
+};
+class geb_Soybeans : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_LentilSeeds : SeedBase {};
+class geb_LentilSeedsPack : SeedPackBase {};
+class geb_Plant_Lentils : PlantBase
+{
+	void geb_Plant_Lentils()
+	{
+		m_FullMaturityTime = 1650;
+	}
+};
+class geb_Lentils : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_WheatSeeds : SeedBase {};
+class geb_WheatSeedsPack : SeedPackBase {};
+class geb_Plant_Wheat : PlantBase
+{
+	void geb_Plant_Wheat()
+	{
+		m_FullMaturityTime = 2250;
+	}
+};
+class geb_Wheat : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_MilletSeeds : SeedBase {};
+class geb_MilletSeedsPack : SeedPackBase {};
+class geb_Plant_Millet : PlantBase
+{
+	void geb_Plant_Millet()
+	{
+		m_FullMaturityTime = 1650;
+	}
+};
+class geb_Millet : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
+class geb_HoneydewSeeds : SeedBase {};
+class geb_HoneydewSeedsPack : SeedPackBase {};
+class geb_Plant_Honeydew : PlantBase
+{
+	void geb_Plant_Honeydew()
+	{
+		m_FullMaturityTime = 2850;
+	}
+};
+class geb_Honeydew : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return false; }
+	override bool CanBeCooked() { return false; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+};
+class geb_HoneydewSlice : Edible_Base
+{
+	override bool CanBeCookedOnStick() { return true; }
+	override bool CanBeCooked() { return true; }
+	override bool IsFruit() { return true; }
+	override bool CanDecay() { return true; }
+	override void SetActions()
+	{
+		super.SetActions();
+		AddAction(ActionForceFeed);
+		AddAction(ActionEatFruit);
+		AddAction(ActionCreateIndoorFireplace);
+		AddAction(ActionCreateIndoorOven);
+	}
+};
+
 // The gourd canteen (crops_data.GOURD): vanilla's Canteen with the dried gourd's model.
 class geb_GourdCanteen : Canteen {};
 
@@ -1340,6 +1997,33 @@ modded class ModItemRegisterCallbacks
 		pType.AddItemInHandsProfileIK("geb_LimaBeans", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
 		pType.AddItemInHandsProfileIK("geb_Sunchokes", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/berries.anm");
 		pType.AddItemInHandsProfileIK("geb_Dill", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Celeriac", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/potato_fresh.anm");
+		pType.AddItemInHandsProfileIK("geb_Sorrel", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Caraway", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Lovage", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_FavaBeans", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_RedCabbage", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/pepper_green_fresh.anm");
+		pType.AddItemInHandsProfileIK("geb_Gooseberries", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/berries.anm");
+		pType.AddItemInHandsProfileIK("geb_RedCurrants", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/berries.anm");
+		pType.AddItemInHandsProfileIK("geb_Cushaw", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_fresh.anm");
+		pType.AddItemInHandsProfileIK("geb_MustardGreens", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_CreasyGreens", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Popcorn", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_fresh.anm");
+		pType.AddItemInHandsProfileIK("geb_Muscadines", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/berries.anm");
+		pType.AddItemInHandsProfileIK("geb_Celery", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_SwissChard", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_BrusselsSprouts", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/berries.anm");
+		pType.AddItemInHandsProfileIK("geb_Shallots", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/apple.anm");
+		pType.AddItemInHandsProfileIK("geb_Chives", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Parsley", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Basil", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Mint", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Soybeans", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Lentils", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/berries.anm");
+		pType.AddItemInHandsProfileIK("geb_Wheat", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Millet", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
+		pType.AddItemInHandsProfileIK("geb_Honeydew", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/pepper_green_fresh.anm");
+		pType.AddItemInHandsProfileIK("geb_HoneydewSlice", "dz/anims/workspaces/player/player_main/props/player_main_1h_fruit.asi", pBehavior, "dz/anims/anm/player/ik/gear/banana.anm");
 		pType.AddItemInHandsProfileIK("geb_CornSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
 		pType.AddItemInHandsProfileIK("geb_OkraSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
 		pType.AddItemInHandsProfileIK("geb_GreenBeanSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
@@ -1392,6 +2076,32 @@ modded class ModItemRegisterCallbacks
 		pType.AddItemInHandsProfileIK("geb_LimaBeanSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
 		pType.AddItemInHandsProfileIK("geb_SunchokeSeedPiecesPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
 		pType.AddItemInHandsProfileIK("geb_DillSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_CeleriacSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_SorrelSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_CarawaySeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_LovageSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_FavaBeanSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_RedCabbageSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_GooseberrySeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_CurrantSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_CushawSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_MustardSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_CreasySeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_PopcornSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_MuscadineSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_CelerySeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_ChardSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_BrusselsSproutSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_ShallotSetsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_ChiveSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_ParsleySeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_BasilSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_MintSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_SoybeanSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_LentilSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_WheatSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_MilletSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
+		pType.AddItemInHandsProfileIK("geb_HoneydewSeedsPack", "dz/anims/workspaces/player/player_main/player_main_1h.asi", pBehavior, "dz/anims/anm/player/ik/gear/zucchini_seeds_pack.anm");
 	}
 	override void RegisterTwoHanded(DayZPlayerType pType, DayzPlayerItemBehaviorCfg pBehavior)
 	{

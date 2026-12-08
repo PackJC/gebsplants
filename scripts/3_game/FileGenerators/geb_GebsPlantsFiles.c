@@ -96,7 +96,14 @@ class geb_GebsPlantsFiles
 			"geb_WinterSquashSeedsPack", "geb_GourdSeedsPack", "geb_OatSeedsPack", "geb_LettuceSeedsPack",
 			"geb_SpinachSeedsPack", "geb_KaleSeedsPack", "geb_BroccoliSeedsPack", "geb_CauliflowerSeedsPack",
 			"geb_KohlrabiSeedsPack", "geb_ParsnipSeedsPack", "geb_HorseradishCuttingsPack", "geb_EggplantSeedsPack",
-			"geb_BlackEyedPeaSeedsPack", "geb_LimaBeanSeedsPack", "geb_SunchokeSeedPiecesPack", "geb_DillSeedsPack"
+			"geb_BlackEyedPeaSeedsPack", "geb_LimaBeanSeedsPack", "geb_SunchokeSeedPiecesPack", "geb_DillSeedsPack",
+			"geb_CeleriacSeedsPack", "geb_SorrelSeedsPack", "geb_CarawaySeedsPack", "geb_LovageSeedsPack",
+			"geb_FavaBeanSeedsPack", "geb_RedCabbageSeedsPack", "geb_GooseberrySeedsPack", "geb_CurrantSeedsPack",
+			"geb_CushawSeedsPack", "geb_MustardSeedsPack", "geb_CreasySeedsPack", "geb_PopcornSeedsPack",
+			"geb_MuscadineSeedsPack", "geb_CelerySeedsPack", "geb_ChardSeedsPack", "geb_BrusselsSproutSeedsPack",
+			"geb_ShallotSetsPack", "geb_ChiveSeedsPack", "geb_ParsleySeedsPack", "geb_BasilSeedsPack",
+			"geb_MintSeedsPack", "geb_SoybeanSeedsPack", "geb_LentilSeedsPack", "geb_WheatSeedsPack",
+			"geb_MilletSeedsPack", "geb_HoneydewSeedsPack"
 		};
 		return names;
 	}
@@ -129,7 +136,14 @@ class geb_GebsPlantsFiles
 			"geb_Spinach", "geb_Kale", "geb_Broccoli", "geb_Cauliflower",
 			"geb_Kohlrabi", "geb_Parsnip", "geb_Horseradish", "geb_Eggplant",
 			"geb_BlackEyedPeas", "geb_LimaBeans", "geb_Sunchokes", "geb_Dill",
-			"geb_GourdCanteen"
+			"geb_GourdCanteen",
+			"geb_Celeriac", "geb_Sorrel", "geb_Caraway", "geb_Lovage",
+			"geb_FavaBeans", "geb_RedCabbage", "geb_Gooseberries", "geb_RedCurrants",
+			"geb_Cushaw", "geb_MustardGreens", "geb_CreasyGreens", "geb_Popcorn",
+			"geb_Muscadines", "geb_Celery", "geb_SwissChard", "geb_BrusselsSprouts",
+			"geb_Shallots", "geb_Chives", "geb_Parsley", "geb_Basil",
+			"geb_Mint", "geb_Soybeans", "geb_Lentils", "geb_Wheat",
+			"geb_Millet", "geb_Honeydew", "geb_HoneydewSlice"
 		};
 		return names;
 	}
@@ -150,7 +164,14 @@ class geb_GebsPlantsFiles
 			"geb_WinterSquashSeeds", "geb_GourdSeeds", "geb_OatSeeds", "geb_LettuceSeeds",
 			"geb_SpinachSeeds", "geb_KaleSeeds", "geb_BroccoliSeeds", "geb_CauliflowerSeeds",
 			"geb_KohlrabiSeeds", "geb_ParsnipSeeds", "geb_HorseradishCuttings", "geb_EggplantSeeds",
-			"geb_BlackEyedPeaSeeds", "geb_LimaBeanSeeds", "geb_SunchokeSeedPieces", "geb_DillSeeds"
+			"geb_BlackEyedPeaSeeds", "geb_LimaBeanSeeds", "geb_SunchokeSeedPieces", "geb_DillSeeds",
+			"geb_CeleriacSeeds", "geb_SorrelSeeds", "geb_CarawaySeeds", "geb_LovageSeeds",
+			"geb_FavaBeanSeeds", "geb_RedCabbageSeeds", "geb_GooseberrySeeds", "geb_CurrantSeeds",
+			"geb_CushawSeeds", "geb_MustardSeeds", "geb_CreasySeeds", "geb_PopcornSeeds",
+			"geb_MuscadineSeeds", "geb_CelerySeeds", "geb_ChardSeeds", "geb_BrusselsSproutSeeds",
+			"geb_ShallotSets", "geb_ChiveSeeds", "geb_ParsleySeeds", "geb_BasilSeeds",
+			"geb_MintSeeds", "geb_SoybeanSeeds", "geb_LentilSeeds", "geb_WheatSeeds",
+			"geb_MilletSeeds", "geb_HoneydewSeeds"
 		};
 		return names;
 	}
@@ -171,7 +192,14 @@ class geb_GebsPlantsFiles
 			"geb_Plant_WinterSquash", "geb_Plant_Gourd", "geb_Plant_Oats", "geb_Plant_Lettuce",
 			"geb_Plant_Spinach", "geb_Plant_Kale", "geb_Plant_Broccoli", "geb_Plant_Cauliflower",
 			"geb_Plant_Kohlrabi", "geb_Plant_Parsnip", "geb_Plant_Horseradish", "geb_Plant_Eggplant",
-			"geb_Plant_BlackEyedPeas", "geb_Plant_LimaBeans", "geb_Plant_Sunchoke", "geb_Plant_Dill"
+			"geb_Plant_BlackEyedPeas", "geb_Plant_LimaBeans", "geb_Plant_Sunchoke", "geb_Plant_Dill",
+			"geb_Plant_Celeriac", "geb_Plant_Sorrel", "geb_Plant_Caraway", "geb_Plant_Lovage",
+			"geb_Plant_FavaBeans", "geb_Plant_RedCabbage", "geb_Plant_Gooseberries", "geb_Plant_Currants",
+			"geb_Plant_Cushaw", "geb_Plant_Mustard", "geb_Plant_Creasy", "geb_Plant_Popcorn",
+			"geb_Plant_Muscadine", "geb_Plant_Celery", "geb_Plant_Chard", "geb_Plant_BrusselsSprouts",
+			"geb_Plant_Shallots", "geb_Plant_Chives", "geb_Plant_Parsley", "geb_Plant_Basil",
+			"geb_Plant_Mint", "geb_Plant_Soybeans", "geb_Plant_Lentils", "geb_Plant_Wheat",
+			"geb_Plant_Millet", "geb_Plant_Honeydew"
 		};
 		return names;
 	}
