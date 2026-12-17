@@ -1,3 +1,13 @@
+/*
+
+  CREATED BY PACKJC
+  https://github.com/PackJC/gebsplants
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344
+  https://discord.com/invite/G8uSGZ8yyf
+  Contributions welcome via github
+
+*/
+
 modded class MissionServer
 {
 	override void OnInit()

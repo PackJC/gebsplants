@@ -1,5 +1,15 @@
+/*
+
+  CREATED BY PACKJC
+  https://github.com/PackJC/gebsplants
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344
+  https://discord.com/invite/G8uSGZ8yyf
+  Contributions welcome via github
+
+*/
+
 // Shared by tobacco's native stacks and crafting recipes. Quantities of leaves/hands are grams;
-// bale quantities remain hand equivalents (0..5), preserving existing saved bales.
+// a bale's quantity counts the hands in it (0..5).
 class geb_TobaccoStacking
 {
 	static bool CanMix(Edible_Base a, Edible_Base b)

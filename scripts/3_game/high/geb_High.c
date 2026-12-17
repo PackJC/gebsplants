@@ -1,8 +1,18 @@
+/*
+
+  CREATED BY PACKJC
+  https://github.com/PackJC/gebsplants
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344
+  https://discord.com/invite/G8uSGZ8yyf
+  Contributions welcome via github
+
+*/
+
 const int GEB_RPC_HIGH = 1734697576;		// "gebh": the server sends a smoker their high (seconds left, strength)
 
 // The high on screen, on the smoker's own client (geb_HighClient in scripts/4_world/entities/geb_joint.c drives it
-// each frame with its strength). The colours roll round the rainbow: the whole picture tinted one hue after another
-// (the colourisation layer vanilla's toxic zones shift), its edges in the opposite hue (the vignette's colour), bright
+// each frame with its strength). The colors roll around the rainbow: the whole picture tinted one hue after another
+// (the colorization layer vanilla's toxic zones shift), its edges in the opposite hue (the vignette's color), bright
 // things glowing a little more, rainbow fringes at the edges of the screen and a touch more contrast. Everything scales
 // with the strength; at 0 the requester stops and vanilla's values come back.
 class PPERequester_GebHigh extends PPERequester_GameplayBase
@@ -28,13 +38,13 @@ class PPERequester_GebHigh extends PPERequester_GameplayBase
 		m_Time += delta;
 		float t = m_Time;
 
-		// once round the rainbow every 12 s: each channel pushed up and down a third of a turn apart
+		// once around the rainbow every 12 s: each channel pushed up and down a third of a turn apart
 		float hue = t * Math.PI2 / 12;
 		float amp = 0.55 * s;
 		float r = 1 + amp * Math.Sin(hue);
 		float g = 1 + amp * Math.Sin(hue + 2.094);
 		float b = 1 + amp * Math.Sin(hue + 4.189);
-		// scaled so the picture keeps its brightness and only its colour moves
+		// scaled so the picture keeps its brightness and only its color moves
 		float lum = 0.299 * r + 0.587 * g + 0.114 * b;
 		r = r / lum;
 		g = g / lum;
@@ -43,7 +53,7 @@ class PPERequester_GebHigh extends PPERequester_GameplayBase
 		float contrast = 1 + 0.08 * s;
 		SetTargetValueFloat(PostProcessEffectType.Glow, PPEGlow.PARAM_CONTRAST, false, contrast, L_TINT, PPOperators.HIGHEST);
 
-		// the edges of the view in the opposite colour, so the picture runs from one hue in the middle to another round it
+		// the edges of the view in the opposite color, so the picture runs from one hue in the middle to another around it
 		float vignette = 0.5 * s;
 		SetTargetValueFloat(PostProcessEffectType.Glow, PPEGlow.PARAM_VIGNETTE, false, vignette, L_VIGNETTE, PPOperators.ADD);
 		float vr = 0.3 * s * (0.5 - 0.5 * Math.Sin(hue));

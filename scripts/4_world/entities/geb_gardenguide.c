@@ -1,3 +1,13 @@
+/*
+
+  CREATED BY PACKJC
+  https://github.com/PackJC/gebsplants
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344
+  https://discord.com/invite/G8uSGZ8yyf
+  Contributions welcome via github
+
+*/
+
 // Geb's Garden Guide (data/config.cpp: geb_GardenGuide, written by tools/guide/make_guide.py).
 // It is vanilla's map (ChernarusMap) retextured: the same model, fold and unfold animations and actions, with the
 // guide's cover, sheet and legend. Unfolding it shows that sheet in the hands: with the server's 3D map vanilla

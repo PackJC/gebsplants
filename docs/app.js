@@ -152,7 +152,7 @@
       "Boil only": "Only as a tea: boiled, it's safe; raw, baked or dried, it upsets the stomach.",
       "Poisonous": "Causes food poisoning: vomiting and stomach pain. Charcoal tablets help.",
       "Deadly": "Causes organ damage that can kill. Only chelation tablets stop it.",
-      "Psychedelic": "Not food: it starts a trip. Colours drift, the view breathes and doubles, and fits of laughter come and go."
+      "Psychedelic": "Not food: it starts a trip. Colors drift, the view breathes and doubles, and fits of laughter come and go."
     };
     const effect = f => f.minutes ? poisonText[f.level] + " One whole mushroom lasts about " + f.minutes +
       " minutes; more make it stronger, then longer." : poisonText[f.level];
@@ -198,7 +198,7 @@
         [c.seeds_cls, "Seeds"], [c.pack_cls, "Seed packet"],
         [c.plant_cls, "Plant"]].filter(Boolean);
       openSheet([
-        h("div", { class: "gallery" }, img(c.plant_img, c.name + " plant", { loading: "eager" }),
+        h("div", { class: "gallery" }, img(c.plant_img, c.plant_name || c.name + " plant", { loading: "eager" }),
           h("div", { class: "thumbs" }, thumbs.map(([s, l]) => h("figure", {}, img(s, l, { loading: "eager" }), h("figcaption", { text: l }))))),
         h("div", { class: "text" },
           h("p", { class: "kicker", text: "Garden crop" }),
@@ -209,7 +209,7 @@
           h("p", { class: "desc", style: "color:var(--muted)", text: c.plant }),
           h("dl", {},
             h("dt", { text: "Ripens in" }), h("dd", { text: "About " + c.minutes + " minutes" }),
-            h("dt", { text: "Harvest" }), h("dd", { text: c.crops + " per plant" }),
+            h("dt", { text: "Harvest" }), h("dd", { text: c.crops + " per plant, in a slot fed compost (about half unfed)" }),
             h("dt", { text: "New seeds" }), h("dd", { text: c.seeds }),
             ...classes.flatMap(([cls, l]) => [h("dt", { text: l }), h("dd", {}, clsButton(cls))])))
       ]);

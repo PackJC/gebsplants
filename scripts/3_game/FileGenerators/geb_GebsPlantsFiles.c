@@ -1,3 +1,13 @@
+/*
+
+  CREATED BY PACKJC
+  https://github.com/PackJC/gebsplants
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344
+  https://discord.com/invite/G8uSGZ8yyf
+  Contributions welcome via github
+
+*/
+
 // Writes Geb's Plants' Central Economy files into $profile:Gebs/mpmissions/ on server start, next to Gebsfish's.
 // Each file's second line is "<!-- Version: x -->", the mod version (constants.c). As in Gebsfish, a file is rewritten
 // only when it is missing or that version differs, so admin edits survive restarts until the version changes; bump
@@ -37,11 +47,11 @@ class geb_GebsPlantsFiles
 			return;
 
 		FPrintln(file, "<types>");
-		FPrintln(file, "    <!-- Seed packets: farm loot like vanilla's seed packs. Vanilla's four packs are about 30 each; these 30 share the same spots, so each is lower -->");
+		FPrintln(file, "    <!-- Seed packets: farm loot like vanilla's seed packs. Vanilla's four packs are about 30 each; these 85 share the same spots, so each is lower -->");
 		WriteTypeList(file, GetSeedPackets(), 4, 14400, 2, false, "food", "Farm");
 		FPrintln(file, "    <!-- Geb's Garden Guide: a field guide on vanilla's folded map, rare on the shelves of farms, villages and towns (vanilla's map is 50 in hunting and office spots) -->");
 		WriteType(file, "geb_GardenGuide", 6, 14400, 3, false, "tools", "Farm,Village,Town", "shelves");
-		FPrintln(file, "    <!-- Wild ginseng (grows through TrajectoryDeciduous, like the mushrooms). Lifetime 3600 rather than the mushrooms' 900: a garden harvest is the same class and drops at the player's feet -->");
+		FPrintln(file, "    <!-- Wild ginseng and berries (grow through vanilla's Trajectory events, like the mushrooms). Lifetime 3600 rather than the mushrooms' 900: a garden harvest is the same class and drops at the player's feet -->");
 		WriteTypeList(file, GetWildPlants(), 0, 3600, 0, true, "food", "");
 		FPrintln(file, "    <!-- Harvests, slices, tobacco and joints (from the garden only) -->");
 		WriteTypeList(file, GetCrops(), 0, 14400, 0, true, "food", "");
@@ -64,13 +74,11 @@ class geb_GebsPlantsFiles
 			return;
 
 		FPrintln(file, "<merge>");
-		FPrintln(file, "    <!-- Wild ginseng on the forest floor of the broadleaf woods, with the mushrooms -->");
-		FPrintln(file, "    <!-- An event's children share its spawns equally, so ginseng takes a share from the mushrooms already in it (vanilla Chernarus: its Lactarius, about half). To keep as many mushrooms, raise the event's <nominal> in db/events.xml -->");
-		FPrintln(file, "    <event name=\"TrajectoryDeciduous\">");
-		FPrintln(file, "        <children>");
-		WriteChildren(file, GetDeciduousPlants(), "lootmax=\"0\" lootmin=\"0\" max=\"0\" min=\"0\"");
-		FPrintln(file, "        </children>");
-		FPrintln(file, "    </event>");
+		FPrintln(file, "    <!-- Wild ginseng and blackberries under the oaks and beeches, blueberries under the spruces and pines, and juniper berries in the fields by the hay bales and straw stacks, with the mushrooms -->");
+		FPrintln(file, "    <!-- An event's children share its spawns equally, so these take a share from the mushrooms already in it (vanilla Chernarus: TrajectoryDeciduous's Lactarius keeps about a third, the two mushrooms of TrajectoryConiferous and of TrajectoryHumus about two thirds). To keep as many mushrooms, raise the event's <nominal> in db/events.xml -->");
+		WriteEvent(file, "TrajectoryDeciduous", GetDeciduousPlants());
+		WriteEvent(file, "TrajectoryConiferous", GetConiferousPlants());
+		WriteEvent(file, "TrajectoryHumus", GetHumusPlants());
 		FPrintln(file, "</merge>");
 
 		EndFile(file, name);
@@ -103,16 +111,18 @@ class geb_GebsPlantsFiles
 			"geb_MuscadineSeedsPack", "geb_CelerySeedsPack", "geb_ChardSeedsPack", "geb_BrusselsSproutSeedsPack",
 			"geb_ShallotSetsPack", "geb_ChiveSeedsPack", "geb_ParsleySeedsPack", "geb_BasilSeedsPack",
 			"geb_MintSeedsPack", "geb_SoybeanSeedsPack", "geb_LentilSeedsPack", "geb_WheatSeedsPack",
-			"geb_MilletSeedsPack", "geb_HoneydewSeedsPack"
+			"geb_MilletSeedsPack", "geb_HoneydewSeedsPack", "geb_BlackberrySeedsPack", "geb_BlueberrySeedsPack",
+			"geb_JuniperSeedsPack", "geb_ConcordSeedsPack", "geb_BlaufrankischSeedsPack", "geb_RieslingSeedsPack",
+			"geb_AgaveSeedsPack"
 		};
 		return names;
 	}
 
-	// Wild plants
+	// Wild plants (foraged or grown: the garden crops of the same names harvest these classes)
 	protected TStringArray GetWildPlants()
 	{
 		TStringArray names = {
-			"geb_Ginseng"
+			"geb_Ginseng", "geb_Blackberries", "geb_Blueberries", "geb_JuniperBerries"
 		};
 		return names;
 	}
@@ -143,7 +153,8 @@ class geb_GebsPlantsFiles
 			"geb_Muscadines", "geb_Celery", "geb_SwissChard", "geb_BrusselsSprouts",
 			"geb_Shallots", "geb_Chives", "geb_Parsley", "geb_Basil",
 			"geb_Mint", "geb_Soybeans", "geb_Lentils", "geb_Wheat",
-			"geb_Millet", "geb_Honeydew", "geb_HoneydewSlice"
+			"geb_Millet", "geb_Honeydew", "geb_HoneydewSlice",
+			"geb_ConcordGrapes", "geb_BlaufrankischGrapes", "geb_RieslingGrapes", "geb_AgaveHeart"
 		};
 		return names;
 	}
@@ -171,7 +182,9 @@ class geb_GebsPlantsFiles
 			"geb_MuscadineSeeds", "geb_CelerySeeds", "geb_ChardSeeds", "geb_BrusselsSproutSeeds",
 			"geb_ShallotSets", "geb_ChiveSeeds", "geb_ParsleySeeds", "geb_BasilSeeds",
 			"geb_MintSeeds", "geb_SoybeanSeeds", "geb_LentilSeeds", "geb_WheatSeeds",
-			"geb_MilletSeeds", "geb_HoneydewSeeds"
+			"geb_MilletSeeds", "geb_HoneydewSeeds", "geb_BlackberrySeeds", "geb_BlueberrySeeds",
+			"geb_JuniperSeeds", "geb_ConcordSeeds", "geb_BlaufrankischSeeds", "geb_RieslingSeeds",
+			"geb_AgaveSeeds"
 		};
 		return names;
 	}
@@ -199,7 +212,9 @@ class geb_GebsPlantsFiles
 			"geb_Plant_Muscadine", "geb_Plant_Celery", "geb_Plant_Chard", "geb_Plant_BrusselsSprouts",
 			"geb_Plant_Shallots", "geb_Plant_Chives", "geb_Plant_Parsley", "geb_Plant_Basil",
 			"geb_Plant_Mint", "geb_Plant_Soybeans", "geb_Plant_Lentils", "geb_Plant_Wheat",
-			"geb_Plant_Millet", "geb_Plant_Honeydew"
+			"geb_Plant_Millet", "geb_Plant_Honeydew", "geb_Plant_Blackberries", "geb_Plant_Blueberries",
+			"geb_Plant_Juniper", "geb_Plant_Concord", "geb_Plant_Blaufrankisch", "geb_Plant_Riesling",
+			"geb_Plant_Agave"
 		};
 		return names;
 	}
@@ -208,7 +223,25 @@ class geb_GebsPlantsFiles
 	protected TStringArray GetDeciduousPlants()
 	{
 		TStringArray names = {
-			"geb_Ginseng"
+			"geb_Ginseng", "geb_Blackberries"
+		};
+		return names;
+	}
+
+	// Into TrajectoryConiferous
+	protected TStringArray GetConiferousPlants()
+	{
+		TStringArray names = {
+			"geb_Blueberries"
+		};
+		return names;
+	}
+
+	// Into TrajectoryHumus
+	protected TStringArray GetHumusPlants()
+	{
+		TStringArray names = {
+			"geb_JuniperBerries"
 		};
 		return names;
 	}
@@ -321,6 +354,16 @@ class geb_GebsPlantsFiles
 	{
 		foreach (string childType : classes)
 			FPrintln(file, "            <child " + attributes + " type=\"" + childType + "\"/>");
+	}
+
+	// One vanilla Trajectory event's block: its name and the ground-spawn children to merge into it.
+	protected void WriteEvent(FileHandle file, string eventName, TStringArray classes)
+	{
+		FPrintln(file, "    <event name=\"" + eventName + "\">");
+		FPrintln(file, "        <children>");
+		WriteChildren(file, classes, "lootmax=\"0\" lootmin=\"0\" max=\"0\" min=\"0\"");
+		FPrintln(file, "        </children>");
+		FPrintln(file, "    </event>");
 	}
 
 	protected void WriteEconomyCore()

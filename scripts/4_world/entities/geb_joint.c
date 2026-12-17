@@ -1,5 +1,15 @@
+/*
+
+  CREATED BY PACKJC
+  https://github.com/PackJC/gebsplants
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344
+  https://discord.com/invite/G8uSGZ8yyf
+  Contributions welcome via github
+
+*/
+
 // Joints: a lit joint (geb_JointLit; rolled and lit by the recipes in geb_cutOutSeeds.c) smoked a puff at a time,
-// and the high it brings: the world rolling slowly round the colours of the rainbow (PPERequester_GebHigh in
+// and the high it brings: the world rolling slowly around the colors of the rainbow (PPERequester_GebHigh in
 // scripts/3_game/high/geb_High.c). The server keeps each smoker's high (when it ends, how many puffs went into it) and
 // sends it to their client, which counts it down and drives the screen effect. A high does not outlast a logout.
 

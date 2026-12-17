@@ -20,7 +20,7 @@ class CfgPatches
 /*
 
 
-	Flora
+	Garden plants
 
 
 */
@@ -575,6 +575,55 @@ class CfgHorticulture
 			healthyTex = "gebsplants\data\horticulture\honeydew\honeydew_plant_co.paa";
 			healthyMat = "gebsplants\data\horticulture\honeydew\honeydew_plant.rvmat";
 		};
+		class geb_Plant_Blackberries
+		{
+			infestedTex = "gebsplants\data\horticulture\blackberries\blackberries_plant_insect_co.paa";
+			infestedMat = "gebsplants\data\horticulture\blackberries\blackberries_plant_insect.rvmat";
+			healthyTex = "gebsplants\data\horticulture\blackberries\blackberries_plant_co.paa";
+			healthyMat = "gebsplants\data\horticulture\blackberries\blackberries_plant.rvmat";
+		};
+		class geb_Plant_Blueberries
+		{
+			infestedTex = "gebsplants\data\horticulture\blueberries\blueberries_plant_insect_co.paa";
+			infestedMat = "gebsplants\data\horticulture\blueberries\blueberries_plant_insect.rvmat";
+			healthyTex = "gebsplants\data\horticulture\blueberries\blueberries_plant_co.paa";
+			healthyMat = "gebsplants\data\horticulture\blueberries\blueberries_plant.rvmat";
+		};
+		class geb_Plant_Juniper
+		{
+			infestedTex = "gebsplants\data\horticulture\juniper\juniper_plant_insect_co.paa";
+			infestedMat = "gebsplants\data\horticulture\juniper\juniper_plant_insect.rvmat";
+			healthyTex = "gebsplants\data\horticulture\juniper\juniper_plant_co.paa";
+			healthyMat = "gebsplants\data\horticulture\juniper\juniper_plant.rvmat";
+		};
+		class geb_Plant_Concord
+		{
+			infestedTex = "gebsplants\data\horticulture\concord\concord_plant_insect_co.paa";
+			infestedMat = "gebsplants\data\horticulture\concord\concord_plant_insect.rvmat";
+			healthyTex = "gebsplants\data\horticulture\concord\concord_plant_co.paa";
+			healthyMat = "gebsplants\data\horticulture\concord\concord_plant.rvmat";
+		};
+		class geb_Plant_Blaufrankisch
+		{
+			infestedTex = "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_plant_insect_co.paa";
+			infestedMat = "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_plant_insect.rvmat";
+			healthyTex = "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_plant_co.paa";
+			healthyMat = "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_plant.rvmat";
+		};
+		class geb_Plant_Riesling
+		{
+			infestedTex = "gebsplants\data\horticulture\riesling\riesling_plant_insect_co.paa";
+			infestedMat = "gebsplants\data\horticulture\riesling\riesling_plant_insect.rvmat";
+			healthyTex = "gebsplants\data\horticulture\riesling\riesling_plant_co.paa";
+			healthyMat = "gebsplants\data\horticulture\riesling\riesling_plant.rvmat";
+		};
+		class geb_Plant_Agave
+		{
+			infestedTex = "gebsplants\data\horticulture\agave\agave_plant_insect_co.paa";
+			infestedMat = "gebsplants\data\horticulture\agave\agave_plant_insect.rvmat";
+			healthyTex = "gebsplants\data\horticulture\agave\agave_plant_co.paa";
+			healthyMat = "gebsplants\data\horticulture\agave\agave_plant.rvmat";
+		};
 	};
 	//Horticulture plants end
 };
@@ -799,6 +848,435 @@ class cfgVehicles
 				{
 					visual_properties[] = { 0,4,4 };
 					nutrition_properties[] = { 5,60,0,1,0,16,1,3 };
+					cooking_properties[] = { 100,20 };
+				};
+			};
+			class FoodStageTransitions: FruitStageTransitions
+			{
+			};
+		};
+		soundImpactType = "organic";
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class openTunaCan
+				{
+					soundSet = "openTunaCan_SoundSet";
+					id = 204;
+				};
+				class pickUpItem
+				{
+					soundSet = "Zucchini_pickup_SoundSet";
+					id = 797;
+				};
+				class Eating_TakeFood
+				{
+					soundSet = "Eating_TakeFood_Soundset";
+					id = 889;
+				};
+				class Eating_BoxOpen
+				{
+					soundSet = "Eating_BoxOpen_Soundset";
+					id = 893;
+				};
+				class Eating_BoxShake
+				{
+					soundSet = "Eating_BoxShake_Soundset";
+					id = 894;
+				};
+				class Eating_BoxEnd
+				{
+					soundSet = "Eating_BoxEnd_Soundset";
+					id = 895;
+				};
+			};
+		};
+	};
+	class geb_Blackberries: Edible_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_Blackberries";
+		descriptionShort = "$STR_geb_BlackberriesDesc";
+		model = "\gebsplants\data\flora\blackberries\blackberries.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 12;
+		weight = 0;
+		stackedUnit = "g";
+		varQuantityInit = 120;
+		varQuantityMin = 0;
+		varQuantityMax = 120;
+		quantityBar = 1;
+		varTemperatureFreezeTime = 2376;
+		varTemperatureThawTime = 2376;
+		varTemperatureMax = 110;
+		temperaturePerQuantityWeight = 1.5;
+		itemSize[] = { 1,1 };
+		inventorySlot[] = { "Ingredient", "DirectCookingA", "DirectCookingB", "DirectCookingC", "SmokingA", "SmokingB", "SmokingC", "SmokingD", "Trap_Bait", "Trap_Bait_2" };
+		hiddenSelections[] = { "cs_raw", "cs_dried" };
+		hiddenSelectionsTextures[] =
+		{
+			"gebsplants\data\flora\blackberries\blackberries_raw_co.paa",
+			"gebsplants\data\flora\blackberries\blackberries_baked_co.paa",
+			"gebsplants\data\flora\blackberries\blackberries_boiled_co.paa",
+			"gebsplants\data\flora\blackberries\blackberries_dried_co.paa",
+			"gebsplants\data\flora\blackberries\blackberries_burnt_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"gebsplants\data\flora\blackberries\blackberries_raw.rvmat",
+			"gebsplants\data\flora\blackberries\blackberries_baked.rvmat",
+			"gebsplants\data\flora\blackberries\blackberries_boiled.rvmat",
+			"gebsplants\data\flora\blackberries\blackberries_dried.rvmat",
+			"gebsplants\data\flora\blackberries\blackberries_burnt.rvmat",
+			"gebsplants\data\flora\blackberries\blackberries_rotten.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 10;
+					healthLevels[] = { {1,{}}, {0.7,{}}, {0.5,{}}, {0.3,{}}, {0,{}} };
+				};
+			};
+		};
+		class Trapping
+		{
+			baitTypes[] = { 3 };
+			baitTypeChances[] = { 0.75 };
+			resultQuantityBaseMod = 0;
+			resultQuantityDispersionMin = 0;
+			resultQuantityDispersionMax = 0;
+		};
+		class AnimationSources: FoodAnimationSources
+		{
+		};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[] = { 0,0,0 };
+					nutrition_properties[] = { 1,45,88,1,0 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Rotten
+				{
+					visual_properties[] = { -1,-1,5 };
+					nutrition_properties[] = { 10,23,10,1,0,16,1,8 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Baked
+				{
+					visual_properties[] = { 0,1,1 };
+					nutrition_properties[] = { 1,70,30,1,0 };
+					cooking_properties[] = { 70,35 };
+				};
+				class Boiled
+				{
+					visual_properties[] = { 0,2,2 };
+					nutrition_properties[] = { 1,60,90,1,0 };
+					cooking_properties[] = { 105,45 };
+				};
+				class Dried
+				{
+					visual_properties[] = { 1,3,3 };
+					nutrition_properties[] = { 1,121,5,1,0 };
+					cooking_properties[] = { 70,30,80 };
+				};
+				class Burned
+				{
+					visual_properties[] = { 0,4,4 };
+					nutrition_properties[] = { 5,45,0,1,0,16,1,3 };
+					cooking_properties[] = { 100,20 };
+				};
+			};
+			class FoodStageTransitions: FruitStageTransitions
+			{
+			};
+		};
+		soundImpactType = "organic";
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class openTunaCan
+				{
+					soundSet = "openTunaCan_SoundSet";
+					id = 204;
+				};
+				class pickUpItem
+				{
+					soundSet = "Zucchini_pickup_SoundSet";
+					id = 797;
+				};
+				class Eating_TakeFood
+				{
+					soundSet = "Eating_TakeFood_Soundset";
+					id = 889;
+				};
+				class Eating_BoxOpen
+				{
+					soundSet = "Eating_BoxOpen_Soundset";
+					id = 893;
+				};
+				class Eating_BoxShake
+				{
+					soundSet = "Eating_BoxShake_Soundset";
+					id = 894;
+				};
+				class Eating_BoxEnd
+				{
+					soundSet = "Eating_BoxEnd_Soundset";
+					id = 895;
+				};
+			};
+		};
+	};
+	class geb_Blueberries: Edible_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_Blueberries";
+		descriptionShort = "$STR_geb_BlueberriesDesc";
+		model = "\gebsplants\data\flora\blueberries\blueberries.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 12;
+		weight = 0;
+		stackedUnit = "g";
+		varQuantityInit = 100;
+		varQuantityMin = 0;
+		varQuantityMax = 100;
+		quantityBar = 1;
+		varTemperatureFreezeTime = 2376;
+		varTemperatureThawTime = 2376;
+		varTemperatureMax = 110;
+		temperaturePerQuantityWeight = 1.5;
+		itemSize[] = { 1,1 };
+		inventorySlot[] = { "Ingredient", "DirectCookingA", "DirectCookingB", "DirectCookingC", "SmokingA", "SmokingB", "SmokingC", "SmokingD", "Trap_Bait", "Trap_Bait_2" };
+		hiddenSelections[] = { "cs_raw", "cs_dried" };
+		hiddenSelectionsTextures[] =
+		{
+			"gebsplants\data\flora\blueberries\blueberries_raw_co.paa",
+			"gebsplants\data\flora\blueberries\blueberries_baked_co.paa",
+			"gebsplants\data\flora\blueberries\blueberries_boiled_co.paa",
+			"gebsplants\data\flora\blueberries\blueberries_dried_co.paa",
+			"gebsplants\data\flora\blueberries\blueberries_burnt_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"gebsplants\data\flora\blueberries\blueberries_raw.rvmat",
+			"gebsplants\data\flora\blueberries\blueberries_baked.rvmat",
+			"gebsplants\data\flora\blueberries\blueberries_boiled.rvmat",
+			"gebsplants\data\flora\blueberries\blueberries_dried.rvmat",
+			"gebsplants\data\flora\blueberries\blueberries_burnt.rvmat",
+			"gebsplants\data\flora\blueberries\blueberries_rotten.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 10;
+					healthLevels[] = { {1,{}}, {0.7,{}}, {0.5,{}}, {0.3,{}}, {0,{}} };
+				};
+			};
+		};
+		class Trapping
+		{
+			baitTypes[] = { 3 };
+			baitTypeChances[] = { 0.75 };
+			resultQuantityBaseMod = 0;
+			resultQuantityDispersionMin = 0;
+			resultQuantityDispersionMax = 0;
+		};
+		class AnimationSources: FoodAnimationSources
+		{
+		};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[] = { 0,0,0 };
+					nutrition_properties[] = { 1,50,85,1,0 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Rotten
+				{
+					visual_properties[] = { -1,-1,5 };
+					nutrition_properties[] = { 10,25,10,1,0,16,1,8 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Baked
+				{
+					visual_properties[] = { 0,1,1 };
+					nutrition_properties[] = { 1,70,30,1,0 };
+					cooking_properties[] = { 70,35 };
+				};
+				class Boiled
+				{
+					visual_properties[] = { 0,2,2 };
+					nutrition_properties[] = { 1,60,90,1,0 };
+					cooking_properties[] = { 105,45 };
+				};
+				class Dried
+				{
+					visual_properties[] = { 1,3,3 };
+					nutrition_properties[] = { 1,135,5,1,0 };
+					cooking_properties[] = { 70,30,80 };
+				};
+				class Burned
+				{
+					visual_properties[] = { 0,4,4 };
+					nutrition_properties[] = { 5,50,0,1,0,16,1,3 };
+					cooking_properties[] = { 100,20 };
+				};
+			};
+			class FoodStageTransitions: FruitStageTransitions
+			{
+			};
+		};
+		soundImpactType = "organic";
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class openTunaCan
+				{
+					soundSet = "openTunaCan_SoundSet";
+					id = 204;
+				};
+				class pickUpItem
+				{
+					soundSet = "Zucchini_pickup_SoundSet";
+					id = 797;
+				};
+				class Eating_TakeFood
+				{
+					soundSet = "Eating_TakeFood_Soundset";
+					id = 889;
+				};
+				class Eating_BoxOpen
+				{
+					soundSet = "Eating_BoxOpen_Soundset";
+					id = 893;
+				};
+				class Eating_BoxShake
+				{
+					soundSet = "Eating_BoxShake_Soundset";
+					id = 894;
+				};
+				class Eating_BoxEnd
+				{
+					soundSet = "Eating_BoxEnd_Soundset";
+					id = 895;
+				};
+			};
+		};
+	};
+	class geb_JuniperBerries: Edible_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_JuniperBerries";
+		descriptionShort = "$STR_geb_JuniperBerriesDesc";
+		model = "\gebsplants\data\flora\juniper\juniper.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 12;
+		weight = 0;
+		stackedUnit = "g";
+		varQuantityInit = 60;
+		varQuantityMin = 0;
+		varQuantityMax = 60;
+		quantityBar = 1;
+		varTemperatureFreezeTime = 2376;
+		varTemperatureThawTime = 2376;
+		varTemperatureMax = 110;
+		temperaturePerQuantityWeight = 1.5;
+		itemSize[] = { 1,1 };
+		inventorySlot[] = { "Ingredient", "DirectCookingA", "DirectCookingB", "DirectCookingC", "SmokingA", "SmokingB", "SmokingC", "SmokingD", "Trap_Bait", "Trap_Bait_2" };
+		hiddenSelections[] = { "cs_raw", "cs_dried" };
+		hiddenSelectionsTextures[] =
+		{
+			"gebsplants\data\flora\juniper\juniper_raw_co.paa",
+			"gebsplants\data\flora\juniper\juniper_baked_co.paa",
+			"gebsplants\data\flora\juniper\juniper_boiled_co.paa",
+			"gebsplants\data\flora\juniper\juniper_dried_co.paa",
+			"gebsplants\data\flora\juniper\juniper_burnt_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"gebsplants\data\flora\juniper\juniper_raw.rvmat",
+			"gebsplants\data\flora\juniper\juniper_baked.rvmat",
+			"gebsplants\data\flora\juniper\juniper_boiled.rvmat",
+			"gebsplants\data\flora\juniper\juniper_dried.rvmat",
+			"gebsplants\data\flora\juniper\juniper_burnt.rvmat",
+			"gebsplants\data\flora\juniper\juniper_rotten.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 10;
+					healthLevels[] = { {1,{}}, {0.7,{}}, {0.5,{}}, {0.3,{}}, {0,{}} };
+				};
+			};
+		};
+		class Trapping
+		{
+			baitTypes[] = { 3 };
+			baitTypeChances[] = { 0.75 };
+			resultQuantityBaseMod = 0;
+			resultQuantityDispersionMin = 0;
+			resultQuantityDispersionMax = 0;
+		};
+		class AnimationSources: FoodAnimationSources
+		{
+		};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[] = { 0,0,0 };
+					nutrition_properties[] = { 1,30,20,1,0,16,1,2 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Rotten
+				{
+					visual_properties[] = { -1,-1,5 };
+					nutrition_properties[] = { 10,15,8,1,0,16,1,8 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Baked
+				{
+					visual_properties[] = { 0,1,1 };
+					nutrition_properties[] = { 1,40,10,1,0 };
+					cooking_properties[] = { 70,35 };
+				};
+				class Boiled
+				{
+					visual_properties[] = { 0,2,2 };
+					nutrition_properties[] = { 1,35,70,1,0 };
+					cooking_properties[] = { 105,45 };
+				};
+				class Dried
+				{
+					visual_properties[] = { 1,3,3 };
+					nutrition_properties[] = { 1,60,3,1,0 };
+					cooking_properties[] = { 70,30,80 };
+				};
+				class Burned
+				{
+					visual_properties[] = { 0,4,4 };
+					nutrition_properties[] = { 5,30,0,1,0,16,1,3 };
 					cooking_properties[] = { 100,20 };
 				};
 			};
@@ -20648,6 +21126,1341 @@ class cfgVehicles
 				{
 					visual_properties[] = { 0,4,4 };
 					nutrition_properties[] = { 5,60,0,1,0,16,1,3 };
+					cooking_properties[] = { 100,20 };
+				};
+			};
+			class FoodStageTransitions: FruitStageTransitions
+			{
+			};
+		};
+		soundImpactType = "organic";
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class openTunaCan
+				{
+					soundSet = "openTunaCan_SoundSet";
+					id = 204;
+				};
+				class pickUpItem
+				{
+					soundSet = "Zucchini_pickup_SoundSet";
+					id = 797;
+				};
+				class Eating_TakeFood
+				{
+					soundSet = "Eating_TakeFood_Soundset";
+					id = 889;
+				};
+				class Eating_BoxOpen
+				{
+					soundSet = "Eating_BoxOpen_Soundset";
+					id = 893;
+				};
+				class Eating_BoxShake
+				{
+					soundSet = "Eating_BoxShake_Soundset";
+					id = 894;
+				};
+				class Eating_BoxEnd
+				{
+					soundSet = "Eating_BoxEnd_Soundset";
+					id = 895;
+				};
+			};
+		};
+	};
+	class geb_BlackberrySeeds: SeedBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_BlackberrySeeds";
+		descriptionShort = "$STR_geb_BlackberrySeedsDesc";
+		model = "\gebsplants\data\horticulture\blackberries\blackberries_seeds.p3d";
+		canBeSplit = 1;
+		varQuantityInit = 20;
+		varQuantityMin = 0;
+		varQuantityMax = 20;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\blackberries\blackberries_seeds.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\blackberries\blackberries_seeds.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\blackberries\blackberries_seeds_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\blackberries\blackberries_seeds_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\blackberries\blackberries_seeds_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			PlantType = "geb_Plant_Blackberries";
+		};
+	};
+	class geb_BlackberrySeedsPack: Inventory_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_BlackberrySeedsPack";
+		descriptionShort = "$STR_geb_BlackberrySeedsPackDesc";
+		model = "\gebsplants\data\horticulture\blackberries\blackberries_seeds_pack.p3d";
+		rotationFlags = 17;
+		quantityBar = 1;
+		itemSize[] = { 1,1 };
+		weight = 30;
+		spawnOffset = 0;
+		lootCategory = "Materials";
+		lootTag[] = { "Farm", "Kitchen", "Forester" };
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\blackberries\blackberries_seeds_pack.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\blackberries\blackberries_seeds_pack.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\blackberries\blackberries_seeds_pack_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\blackberries\blackberries_seeds_pack_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\blackberries\blackberries_seeds_pack_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			ContainsSeedsType = "geb_BlackberrySeeds";
+			ContainsSeedsQuantity = 10;
+		};
+		class UserActions
+		{
+			class EmptyPack
+			{
+				displayNameDefault = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack0";
+				displayName = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack1";
+				position = "action";
+				onlyForPlayer = 1;
+				radius = 2;
+				condition = "true";
+				statement = "this callMethod ['EmptySeedPack', _person];";
+			};
+		};
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class pickup
+				{
+					soundSet = "seedpack_pickup_SoundSet";
+					id = 797;
+				};
+			};
+		};
+	};
+	class geb_Plant_Blackberries: PlantBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_Plant_Blackberries";
+		descriptionShort = "$STR_geb_Plant_BlackberriesDesc";
+		model = "\gebsplants\data\horticulture\blackberries\blackberries_plant.p3d";
+		hiddenSelectionsTextures[] = { "gebsplants\data\horticulture\blackberries\blackberries_plant_co.paa" };
+		hiddenSelectionsMaterials[] = { "gebsplants\data\horticulture\blackberries\blackberries_plant.rvmat" };
+		class Horticulture
+		{
+			GrowthStagesCount = 6;
+			CropsCount = 6;
+			CropsType = "geb_Blackberries";
+		};
+	};
+	class geb_BlueberrySeeds: SeedBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_BlueberrySeeds";
+		descriptionShort = "$STR_geb_BlueberrySeedsDesc";
+		model = "\gebsplants\data\horticulture\blueberries\blueberries_seeds.p3d";
+		canBeSplit = 1;
+		varQuantityInit = 20;
+		varQuantityMin = 0;
+		varQuantityMax = 20;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\blueberries\blueberries_seeds.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\blueberries\blueberries_seeds.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\blueberries\blueberries_seeds_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\blueberries\blueberries_seeds_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\blueberries\blueberries_seeds_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			PlantType = "geb_Plant_Blueberries";
+		};
+	};
+	class geb_BlueberrySeedsPack: Inventory_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_BlueberrySeedsPack";
+		descriptionShort = "$STR_geb_BlueberrySeedsPackDesc";
+		model = "\gebsplants\data\horticulture\blueberries\blueberries_seeds_pack.p3d";
+		rotationFlags = 17;
+		quantityBar = 1;
+		itemSize[] = { 1,1 };
+		weight = 30;
+		spawnOffset = 0;
+		lootCategory = "Materials";
+		lootTag[] = { "Farm", "Kitchen", "Forester" };
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\blueberries\blueberries_seeds_pack.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\blueberries\blueberries_seeds_pack.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\blueberries\blueberries_seeds_pack_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\blueberries\blueberries_seeds_pack_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\blueberries\blueberries_seeds_pack_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			ContainsSeedsType = "geb_BlueberrySeeds";
+			ContainsSeedsQuantity = 10;
+		};
+		class UserActions
+		{
+			class EmptyPack
+			{
+				displayNameDefault = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack0";
+				displayName = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack1";
+				position = "action";
+				onlyForPlayer = 1;
+				radius = 2;
+				condition = "true";
+				statement = "this callMethod ['EmptySeedPack', _person];";
+			};
+		};
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class pickup
+				{
+					soundSet = "seedpack_pickup_SoundSet";
+					id = 797;
+				};
+			};
+		};
+	};
+	class geb_Plant_Blueberries: PlantBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_Plant_Blueberries";
+		descriptionShort = "$STR_geb_Plant_BlueberriesDesc";
+		model = "\gebsplants\data\horticulture\blueberries\blueberries_plant.p3d";
+		hiddenSelectionsTextures[] = { "gebsplants\data\horticulture\blueberries\blueberries_plant_co.paa" };
+		hiddenSelectionsMaterials[] = { "gebsplants\data\horticulture\blueberries\blueberries_plant.rvmat" };
+		class Horticulture
+		{
+			GrowthStagesCount = 6;
+			CropsCount = 6;
+			CropsType = "geb_Blueberries";
+		};
+	};
+	class geb_JuniperSeeds: SeedBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_JuniperSeeds";
+		descriptionShort = "$STR_geb_JuniperSeedsDesc";
+		model = "\gebsplants\data\horticulture\juniper\juniper_seeds.p3d";
+		canBeSplit = 1;
+		varQuantityInit = 20;
+		varQuantityMin = 0;
+		varQuantityMax = 20;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\juniper\juniper_seeds.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\juniper\juniper_seeds.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\juniper\juniper_seeds_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\juniper\juniper_seeds_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\juniper\juniper_seeds_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			PlantType = "geb_Plant_Juniper";
+		};
+	};
+	class geb_JuniperSeedsPack: Inventory_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_JuniperSeedsPack";
+		descriptionShort = "$STR_geb_JuniperSeedsPackDesc";
+		model = "\gebsplants\data\horticulture\juniper\juniper_seeds_pack.p3d";
+		rotationFlags = 17;
+		quantityBar = 1;
+		itemSize[] = { 1,1 };
+		weight = 30;
+		spawnOffset = 0;
+		lootCategory = "Materials";
+		lootTag[] = { "Farm", "Kitchen", "Forester" };
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\juniper\juniper_seeds_pack.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\juniper\juniper_seeds_pack.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\juniper\juniper_seeds_pack_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\juniper\juniper_seeds_pack_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\juniper\juniper_seeds_pack_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			ContainsSeedsType = "geb_JuniperSeeds";
+			ContainsSeedsQuantity = 10;
+		};
+		class UserActions
+		{
+			class EmptyPack
+			{
+				displayNameDefault = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack0";
+				displayName = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack1";
+				position = "action";
+				onlyForPlayer = 1;
+				radius = 2;
+				condition = "true";
+				statement = "this callMethod ['EmptySeedPack', _person];";
+			};
+		};
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class pickup
+				{
+					soundSet = "seedpack_pickup_SoundSet";
+					id = 797;
+				};
+			};
+		};
+	};
+	class geb_Plant_Juniper: PlantBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_Plant_Juniper";
+		descriptionShort = "$STR_geb_Plant_JuniperDesc";
+		model = "\gebsplants\data\horticulture\juniper\juniper_plant.p3d";
+		hiddenSelectionsTextures[] = { "gebsplants\data\horticulture\juniper\juniper_plant_co.paa" };
+		hiddenSelectionsMaterials[] = { "gebsplants\data\horticulture\juniper\juniper_plant.rvmat" };
+		class Horticulture
+		{
+			GrowthStagesCount = 6;
+			CropsCount = 4;
+			CropsType = "geb_JuniperBerries";
+		};
+	};
+	class geb_ConcordSeeds: SeedBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_ConcordSeeds";
+		descriptionShort = "$STR_geb_ConcordSeedsDesc";
+		model = "\gebsplants\data\horticulture\concord\concord_seeds.p3d";
+		canBeSplit = 1;
+		varQuantityInit = 20;
+		varQuantityMin = 0;
+		varQuantityMax = 20;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\concord\concord_seeds.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\concord\concord_seeds.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\concord\concord_seeds_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\concord\concord_seeds_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\concord\concord_seeds_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			PlantType = "geb_Plant_Concord";
+		};
+	};
+	class geb_ConcordSeedsPack: Inventory_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_ConcordSeedsPack";
+		descriptionShort = "$STR_geb_ConcordSeedsPackDesc";
+		model = "\gebsplants\data\horticulture\concord\concord_seeds_pack.p3d";
+		rotationFlags = 17;
+		quantityBar = 1;
+		itemSize[] = { 1,1 };
+		weight = 30;
+		spawnOffset = 0;
+		lootCategory = "Materials";
+		lootTag[] = { "Farm", "Kitchen", "Forester" };
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\concord\concord_seeds_pack.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\concord\concord_seeds_pack.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\concord\concord_seeds_pack_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\concord\concord_seeds_pack_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\concord\concord_seeds_pack_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			ContainsSeedsType = "geb_ConcordSeeds";
+			ContainsSeedsQuantity = 10;
+		};
+		class UserActions
+		{
+			class EmptyPack
+			{
+				displayNameDefault = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack0";
+				displayName = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack1";
+				position = "action";
+				onlyForPlayer = 1;
+				radius = 2;
+				condition = "true";
+				statement = "this callMethod ['EmptySeedPack', _person];";
+			};
+		};
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class pickup
+				{
+					soundSet = "seedpack_pickup_SoundSet";
+					id = 797;
+				};
+			};
+		};
+	};
+	class geb_Plant_Concord: PlantBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_Plant_Concord";
+		descriptionShort = "$STR_geb_Plant_ConcordDesc";
+		model = "\gebsplants\data\horticulture\concord\concord_plant.p3d";
+		hiddenSelectionsTextures[] = { "gebsplants\data\horticulture\concord\concord_plant_co.paa" };
+		hiddenSelectionsMaterials[] = { "gebsplants\data\horticulture\concord\concord_plant.rvmat" };
+		class Horticulture
+		{
+			GrowthStagesCount = 6;
+			CropsCount = 4;
+			CropsType = "geb_ConcordGrapes";
+		};
+	};
+	class geb_ConcordGrapes: Edible_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_ConcordGrapes";
+		descriptionShort = "$STR_geb_ConcordGrapesDesc";
+		model = "\gebsplants\data\horticulture\concord\concord.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 12;
+		weight = 0;
+		stackedUnit = "g";
+		varQuantityInit = 250;
+		varQuantityMin = 0;
+		varQuantityMax = 250;
+		quantityBar = 1;
+		varTemperatureFreezeTime = 2376;
+		varTemperatureThawTime = 2376;
+		varTemperatureMax = 110;
+		temperaturePerQuantityWeight = 1.5;
+		itemSize[] = { 2,2 };
+		inventorySlot[] = { "Ingredient", "DirectCookingA", "DirectCookingB", "DirectCookingC", "SmokingA", "SmokingB", "SmokingC", "SmokingD", "Trap_Bait", "Trap_Bait_2" };
+		hiddenSelections[] = { "cs_raw", "cs_dried" };
+		hiddenSelectionsTextures[] =
+		{
+			"gebsplants\data\horticulture\concord\concord_raw_co.paa",
+			"gebsplants\data\horticulture\concord\concord_baked_co.paa",
+			"gebsplants\data\horticulture\concord\concord_boiled_co.paa",
+			"gebsplants\data\horticulture\concord\concord_dried_co.paa",
+			"gebsplants\data\horticulture\concord\concord_burnt_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"gebsplants\data\horticulture\concord\concord_raw.rvmat",
+			"gebsplants\data\horticulture\concord\concord_baked.rvmat",
+			"gebsplants\data\horticulture\concord\concord_boiled.rvmat",
+			"gebsplants\data\horticulture\concord\concord_dried.rvmat",
+			"gebsplants\data\horticulture\concord\concord_burnt.rvmat",
+			"gebsplants\data\horticulture\concord\concord_rotten.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 10;
+					healthLevels[] = { {1,{}}, {0.7,{}}, {0.5,{}}, {0.3,{}}, {0,{}} };
+				};
+			};
+		};
+		class Trapping
+		{
+			baitTypes[] = { 3 };
+			baitTypeChances[] = { 0.75 };
+			resultQuantityBaseMod = 0;
+			resultQuantityDispersionMin = 0;
+			resultQuantityDispersionMax = 0;
+		};
+		class AnimationSources: FoodAnimationSources
+		{
+		};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[] = { 0,0,0 };
+					nutrition_properties[] = { 1,65,85,1,0 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Rotten
+				{
+					visual_properties[] = { -1,-1,5 };
+					nutrition_properties[] = { 10,25,10,1,0,16,1,8 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Baked
+				{
+					visual_properties[] = { 0,1,1 };
+					nutrition_properties[] = { 1,80,30,1,0 };
+					cooking_properties[] = { 70,35 };
+				};
+				class Boiled
+				{
+					visual_properties[] = { 0,2,2 };
+					nutrition_properties[] = { 1,75,85,1,0 };
+					cooking_properties[] = { 105,45 };
+				};
+				class Dried
+				{
+					visual_properties[] = { 1,3,3 };
+					nutrition_properties[] = { 1,175,5,1,0 };
+					cooking_properties[] = { 70,30,80 };
+				};
+				class Burned
+				{
+					visual_properties[] = { 0,4,4 };
+					nutrition_properties[] = { 5,65,0,1,0,16,1,3 };
+					cooking_properties[] = { 100,20 };
+				};
+			};
+			class FoodStageTransitions: FruitStageTransitions
+			{
+			};
+		};
+		soundImpactType = "organic";
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class openTunaCan
+				{
+					soundSet = "openTunaCan_SoundSet";
+					id = 204;
+				};
+				class pickUpItem
+				{
+					soundSet = "Zucchini_pickup_SoundSet";
+					id = 797;
+				};
+				class Eating_TakeFood
+				{
+					soundSet = "Eating_TakeFood_Soundset";
+					id = 889;
+				};
+				class Eating_BoxOpen
+				{
+					soundSet = "Eating_BoxOpen_Soundset";
+					id = 893;
+				};
+				class Eating_BoxShake
+				{
+					soundSet = "Eating_BoxShake_Soundset";
+					id = 894;
+				};
+				class Eating_BoxEnd
+				{
+					soundSet = "Eating_BoxEnd_Soundset";
+					id = 895;
+				};
+			};
+		};
+	};
+	class geb_BlaufrankischSeeds: SeedBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_BlaufrankischSeeds";
+		descriptionShort = "$STR_geb_BlaufrankischSeedsDesc";
+		model = "\gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds.p3d";
+		canBeSplit = 1;
+		varQuantityInit = 20;
+		varQuantityMin = 0;
+		varQuantityMax = 20;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			PlantType = "geb_Plant_Blaufrankisch";
+		};
+	};
+	class geb_BlaufrankischSeedsPack: Inventory_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_BlaufrankischSeedsPack";
+		descriptionShort = "$STR_geb_BlaufrankischSeedsPackDesc";
+		model = "\gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_pack.p3d";
+		rotationFlags = 17;
+		quantityBar = 1;
+		itemSize[] = { 1,1 };
+		weight = 30;
+		spawnOffset = 0;
+		lootCategory = "Materials";
+		lootTag[] = { "Farm", "Kitchen", "Forester" };
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_pack.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_pack.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_pack_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_pack_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_seeds_pack_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			ContainsSeedsType = "geb_BlaufrankischSeeds";
+			ContainsSeedsQuantity = 10;
+		};
+		class UserActions
+		{
+			class EmptyPack
+			{
+				displayNameDefault = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack0";
+				displayName = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack1";
+				position = "action";
+				onlyForPlayer = 1;
+				radius = 2;
+				condition = "true";
+				statement = "this callMethod ['EmptySeedPack', _person];";
+			};
+		};
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class pickup
+				{
+					soundSet = "seedpack_pickup_SoundSet";
+					id = 797;
+				};
+			};
+		};
+	};
+	class geb_Plant_Blaufrankisch: PlantBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_Plant_Blaufrankisch";
+		descriptionShort = "$STR_geb_Plant_BlaufrankischDesc";
+		model = "\gebsplants\data\horticulture\blaufrankisch\blaufrankisch_plant.p3d";
+		hiddenSelectionsTextures[] = { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_plant_co.paa" };
+		hiddenSelectionsMaterials[] = { "gebsplants\data\horticulture\blaufrankisch\blaufrankisch_plant.rvmat" };
+		class Horticulture
+		{
+			GrowthStagesCount = 6;
+			CropsCount = 4;
+			CropsType = "geb_BlaufrankischGrapes";
+		};
+	};
+	class geb_BlaufrankischGrapes: Edible_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_BlaufrankischGrapes";
+		descriptionShort = "$STR_geb_BlaufrankischGrapesDesc";
+		model = "\gebsplants\data\horticulture\blaufrankisch\blaufrankisch.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 12;
+		weight = 0;
+		stackedUnit = "g";
+		varQuantityInit = 250;
+		varQuantityMin = 0;
+		varQuantityMax = 250;
+		quantityBar = 1;
+		varTemperatureFreezeTime = 2376;
+		varTemperatureThawTime = 2376;
+		varTemperatureMax = 110;
+		temperaturePerQuantityWeight = 1.5;
+		itemSize[] = { 2,2 };
+		inventorySlot[] = { "Ingredient", "DirectCookingA", "DirectCookingB", "DirectCookingC", "SmokingA", "SmokingB", "SmokingC", "SmokingD", "Trap_Bait", "Trap_Bait_2" };
+		hiddenSelections[] = { "cs_raw", "cs_dried" };
+		hiddenSelectionsTextures[] =
+		{
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_raw_co.paa",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_baked_co.paa",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_boiled_co.paa",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_dried_co.paa",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_burnt_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_raw.rvmat",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_baked.rvmat",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_boiled.rvmat",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_dried.rvmat",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_burnt.rvmat",
+			"gebsplants\data\horticulture\blaufrankisch\blaufrankisch_rotten.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 10;
+					healthLevels[] = { {1,{}}, {0.7,{}}, {0.5,{}}, {0.3,{}}, {0,{}} };
+				};
+			};
+		};
+		class Trapping
+		{
+			baitTypes[] = { 3 };
+			baitTypeChances[] = { 0.75 };
+			resultQuantityBaseMod = 0;
+			resultQuantityDispersionMin = 0;
+			resultQuantityDispersionMax = 0;
+		};
+		class AnimationSources: FoodAnimationSources
+		{
+		};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[] = { 0,0,0 };
+					nutrition_properties[] = { 1,60,85,1,0 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Rotten
+				{
+					visual_properties[] = { -1,-1,5 };
+					nutrition_properties[] = { 10,25,10,1,0,16,1,8 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Baked
+				{
+					visual_properties[] = { 0,1,1 };
+					nutrition_properties[] = { 1,75,30,1,0 };
+					cooking_properties[] = { 70,35 };
+				};
+				class Boiled
+				{
+					visual_properties[] = { 0,2,2 };
+					nutrition_properties[] = { 1,70,85,1,0 };
+					cooking_properties[] = { 105,45 };
+				};
+				class Dried
+				{
+					visual_properties[] = { 1,3,3 };
+					nutrition_properties[] = { 1,162,5,1,0 };
+					cooking_properties[] = { 70,30,80 };
+				};
+				class Burned
+				{
+					visual_properties[] = { 0,4,4 };
+					nutrition_properties[] = { 5,60,0,1,0,16,1,3 };
+					cooking_properties[] = { 100,20 };
+				};
+			};
+			class FoodStageTransitions: FruitStageTransitions
+			{
+			};
+		};
+		soundImpactType = "organic";
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class openTunaCan
+				{
+					soundSet = "openTunaCan_SoundSet";
+					id = 204;
+				};
+				class pickUpItem
+				{
+					soundSet = "Zucchini_pickup_SoundSet";
+					id = 797;
+				};
+				class Eating_TakeFood
+				{
+					soundSet = "Eating_TakeFood_Soundset";
+					id = 889;
+				};
+				class Eating_BoxOpen
+				{
+					soundSet = "Eating_BoxOpen_Soundset";
+					id = 893;
+				};
+				class Eating_BoxShake
+				{
+					soundSet = "Eating_BoxShake_Soundset";
+					id = 894;
+				};
+				class Eating_BoxEnd
+				{
+					soundSet = "Eating_BoxEnd_Soundset";
+					id = 895;
+				};
+			};
+		};
+	};
+	class geb_RieslingSeeds: SeedBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_RieslingSeeds";
+		descriptionShort = "$STR_geb_RieslingSeedsDesc";
+		model = "\gebsplants\data\horticulture\riesling\riesling_seeds.p3d";
+		canBeSplit = 1;
+		varQuantityInit = 20;
+		varQuantityMin = 0;
+		varQuantityMax = 20;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\riesling\riesling_seeds.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\riesling\riesling_seeds.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\riesling\riesling_seeds_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\riesling\riesling_seeds_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\riesling\riesling_seeds_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			PlantType = "geb_Plant_Riesling";
+		};
+	};
+	class geb_RieslingSeedsPack: Inventory_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_RieslingSeedsPack";
+		descriptionShort = "$STR_geb_RieslingSeedsPackDesc";
+		model = "\gebsplants\data\horticulture\riesling\riesling_seeds_pack.p3d";
+		rotationFlags = 17;
+		quantityBar = 1;
+		itemSize[] = { 1,1 };
+		weight = 30;
+		spawnOffset = 0;
+		lootCategory = "Materials";
+		lootTag[] = { "Farm", "Kitchen", "Forester" };
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\riesling\riesling_seeds_pack.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\riesling\riesling_seeds_pack.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\riesling\riesling_seeds_pack_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\riesling\riesling_seeds_pack_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\riesling\riesling_seeds_pack_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			ContainsSeedsType = "geb_RieslingSeeds";
+			ContainsSeedsQuantity = 10;
+		};
+		class UserActions
+		{
+			class EmptyPack
+			{
+				displayNameDefault = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack0";
+				displayName = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack1";
+				position = "action";
+				onlyForPlayer = 1;
+				radius = 2;
+				condition = "true";
+				statement = "this callMethod ['EmptySeedPack', _person];";
+			};
+		};
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class pickup
+				{
+					soundSet = "seedpack_pickup_SoundSet";
+					id = 797;
+				};
+			};
+		};
+	};
+	class geb_Plant_Riesling: PlantBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_Plant_Riesling";
+		descriptionShort = "$STR_geb_Plant_RieslingDesc";
+		model = "\gebsplants\data\horticulture\riesling\riesling_plant.p3d";
+		hiddenSelectionsTextures[] = { "gebsplants\data\horticulture\riesling\riesling_plant_co.paa" };
+		hiddenSelectionsMaterials[] = { "gebsplants\data\horticulture\riesling\riesling_plant.rvmat" };
+		class Horticulture
+		{
+			GrowthStagesCount = 6;
+			CropsCount = 4;
+			CropsType = "geb_RieslingGrapes";
+		};
+	};
+	class geb_RieslingGrapes: Edible_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_RieslingGrapes";
+		descriptionShort = "$STR_geb_RieslingGrapesDesc";
+		model = "\gebsplants\data\horticulture\riesling\riesling.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 12;
+		weight = 0;
+		stackedUnit = "g";
+		varQuantityInit = 250;
+		varQuantityMin = 0;
+		varQuantityMax = 250;
+		quantityBar = 1;
+		varTemperatureFreezeTime = 2376;
+		varTemperatureThawTime = 2376;
+		varTemperatureMax = 110;
+		temperaturePerQuantityWeight = 1.5;
+		itemSize[] = { 2,2 };
+		inventorySlot[] = { "Ingredient", "DirectCookingA", "DirectCookingB", "DirectCookingC", "SmokingA", "SmokingB", "SmokingC", "SmokingD", "Trap_Bait", "Trap_Bait_2" };
+		hiddenSelections[] = { "cs_raw", "cs_dried" };
+		hiddenSelectionsTextures[] =
+		{
+			"gebsplants\data\horticulture\riesling\riesling_raw_co.paa",
+			"gebsplants\data\horticulture\riesling\riesling_baked_co.paa",
+			"gebsplants\data\horticulture\riesling\riesling_boiled_co.paa",
+			"gebsplants\data\horticulture\riesling\riesling_dried_co.paa",
+			"gebsplants\data\horticulture\riesling\riesling_burnt_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"gebsplants\data\horticulture\riesling\riesling_raw.rvmat",
+			"gebsplants\data\horticulture\riesling\riesling_baked.rvmat",
+			"gebsplants\data\horticulture\riesling\riesling_boiled.rvmat",
+			"gebsplants\data\horticulture\riesling\riesling_dried.rvmat",
+			"gebsplants\data\horticulture\riesling\riesling_burnt.rvmat",
+			"gebsplants\data\horticulture\riesling\riesling_rotten.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 10;
+					healthLevels[] = { {1,{}}, {0.7,{}}, {0.5,{}}, {0.3,{}}, {0,{}} };
+				};
+			};
+		};
+		class Trapping
+		{
+			baitTypes[] = { 3 };
+			baitTypeChances[] = { 0.75 };
+			resultQuantityBaseMod = 0;
+			resultQuantityDispersionMin = 0;
+			resultQuantityDispersionMax = 0;
+		};
+		class AnimationSources: FoodAnimationSources
+		{
+		};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[] = { 0,0,0 };
+					nutrition_properties[] = { 1,60,85,1,0 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Rotten
+				{
+					visual_properties[] = { -1,-1,5 };
+					nutrition_properties[] = { 10,25,10,1,0,16,1,8 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Baked
+				{
+					visual_properties[] = { 0,1,1 };
+					nutrition_properties[] = { 1,75,30,1,0 };
+					cooking_properties[] = { 70,35 };
+				};
+				class Boiled
+				{
+					visual_properties[] = { 0,2,2 };
+					nutrition_properties[] = { 1,70,85,1,0 };
+					cooking_properties[] = { 105,45 };
+				};
+				class Dried
+				{
+					visual_properties[] = { 1,3,3 };
+					nutrition_properties[] = { 1,162,5,1,0 };
+					cooking_properties[] = { 70,30,80 };
+				};
+				class Burned
+				{
+					visual_properties[] = { 0,4,4 };
+					nutrition_properties[] = { 5,60,0,1,0,16,1,3 };
+					cooking_properties[] = { 100,20 };
+				};
+			};
+			class FoodStageTransitions: FruitStageTransitions
+			{
+			};
+		};
+		soundImpactType = "organic";
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class openTunaCan
+				{
+					soundSet = "openTunaCan_SoundSet";
+					id = 204;
+				};
+				class pickUpItem
+				{
+					soundSet = "Zucchini_pickup_SoundSet";
+					id = 797;
+				};
+				class Eating_TakeFood
+				{
+					soundSet = "Eating_TakeFood_Soundset";
+					id = 889;
+				};
+				class Eating_BoxOpen
+				{
+					soundSet = "Eating_BoxOpen_Soundset";
+					id = 893;
+				};
+				class Eating_BoxShake
+				{
+					soundSet = "Eating_BoxShake_Soundset";
+					id = 894;
+				};
+				class Eating_BoxEnd
+				{
+					soundSet = "Eating_BoxEnd_Soundset";
+					id = 895;
+				};
+			};
+		};
+	};
+	class geb_AgaveSeeds: SeedBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_AgaveSeeds";
+		descriptionShort = "$STR_geb_AgaveSeedsDesc";
+		model = "\gebsplants\data\horticulture\agave\agave_seeds.p3d";
+		canBeSplit = 1;
+		varQuantityInit = 10;
+		varQuantityMin = 0;
+		varQuantityMax = 10;
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\agave\agave_seeds.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\agave\agave_seeds.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\agave\agave_seeds_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\agave\agave_seeds_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\agave\agave_seeds_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			PlantType = "geb_Plant_Agave";
+		};
+	};
+	class geb_AgaveSeedsPack: Inventory_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_AgaveSeedsPack";
+		descriptionShort = "$STR_geb_AgaveSeedsPackDesc";
+		model = "\gebsplants\data\horticulture\agave\agave_seeds_pack.p3d";
+		rotationFlags = 17;
+		quantityBar = 1;
+		itemSize[] = { 1,1 };
+		weight = 30;
+		spawnOffset = 0;
+		lootCategory = "Materials";
+		lootTag[] = { "Farm", "Kitchen", "Forester" };
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 5;
+					healthLevels[] =
+					{
+						{ 1, { "gebsplants\data\horticulture\agave\agave_seeds_pack.rvmat" } },
+						{ 0.7, { "gebsplants\data\horticulture\agave\agave_seeds_pack.rvmat" } },
+						{ 0.5, { "gebsplants\data\horticulture\agave\agave_seeds_pack_damage.rvmat" } },
+						{ 0.3, { "gebsplants\data\horticulture\agave\agave_seeds_pack_damage.rvmat" } },
+						{ 0, { "gebsplants\data\horticulture\agave\agave_seeds_pack_destruct.rvmat" } }
+					};
+				};
+			};
+		};
+		class Horticulture
+		{
+			ContainsSeedsType = "geb_AgaveSeeds";
+			ContainsSeedsQuantity = 6;
+		};
+		class UserActions
+		{
+			class EmptyPack
+			{
+				displayNameDefault = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack0";
+				displayName = "$STR_CfgVehicles_TomatoSeedsPack_UserActions_EmptyPack1";
+				position = "action";
+				onlyForPlayer = 1;
+				radius = 2;
+				condition = "true";
+				statement = "this callMethod ['EmptySeedPack', _person];";
+			};
+		};
+		class AnimEvents
+		{
+			class SoundWeapon
+			{
+				class pickup
+				{
+					soundSet = "seedpack_pickup_SoundSet";
+					id = 797;
+				};
+			};
+		};
+	};
+	class geb_Plant_Agave: PlantBase
+	{
+		scope = 2;
+		displayName = "$STR_geb_Plant_Agave";
+		descriptionShort = "$STR_geb_Plant_AgaveDesc";
+		model = "\gebsplants\data\horticulture\agave\agave_plant.p3d";
+		hiddenSelectionsTextures[] = { "gebsplants\data\horticulture\agave\agave_plant_co.paa" };
+		hiddenSelectionsMaterials[] = { "gebsplants\data\horticulture\agave\agave_plant.rvmat" };
+		class Horticulture
+		{
+			GrowthStagesCount = 6;
+			CropsCount = 1;
+			CropsType = "geb_AgaveHeart";
+		};
+	};
+	class geb_AgaveHeart: Edible_Base
+	{
+		scope = 2;
+		displayName = "$STR_geb_AgaveHeart";
+		descriptionShort = "$STR_geb_AgaveHeartDesc";
+		model = "\gebsplants\data\horticulture\agave\agave.p3d";
+		debug_ItemCategory = 6;
+		rotationFlags = 12;
+		weight = 0;
+		stackedUnit = "g";
+		varQuantityInit = 3000;
+		varQuantityMin = 0;
+		varQuantityMax = 3000;
+		quantityBar = 1;
+		varTemperatureFreezeTime = 2376;
+		varTemperatureThawTime = 2376;
+		varTemperatureMax = 110;
+		temperaturePerQuantityWeight = 1.5;
+		itemSize[] = { 3,3 };
+		inventorySlot[] = { "Ingredient", "DirectCookingA", "DirectCookingB", "DirectCookingC", "SmokingA", "SmokingB", "SmokingC", "SmokingD", "Trap_Bait", "Trap_Bait_2" };
+		hiddenSelections[] = { "cs_raw", "cs_dried" };
+		hiddenSelectionsTextures[] =
+		{
+			"gebsplants\data\horticulture\agave\agave_raw_co.paa",
+			"gebsplants\data\horticulture\agave\agave_baked_co.paa",
+			"gebsplants\data\horticulture\agave\agave_boiled_co.paa",
+			"gebsplants\data\horticulture\agave\agave_dried_co.paa",
+			"gebsplants\data\horticulture\agave\agave_burnt_co.paa"
+		};
+		hiddenSelectionsMaterials[] =
+		{
+			"gebsplants\data\horticulture\agave\agave_raw.rvmat",
+			"gebsplants\data\horticulture\agave\agave_baked.rvmat",
+			"gebsplants\data\horticulture\agave\agave_boiled.rvmat",
+			"gebsplants\data\horticulture\agave\agave_dried.rvmat",
+			"gebsplants\data\horticulture\agave\agave_burnt.rvmat",
+			"gebsplants\data\horticulture\agave\agave_rotten.rvmat"
+		};
+		class DamageSystem
+		{
+			class GlobalHealth
+			{
+				class Health
+				{
+					hitpoints = 10;
+					healthLevels[] = { {1,{}}, {0.7,{}}, {0.5,{}}, {0.3,{}}, {0,{}} };
+				};
+			};
+		};
+		class Trapping
+		{
+			baitTypes[] = { 3 };
+			baitTypeChances[] = { 0.75 };
+			resultQuantityBaseMod = 0;
+			resultQuantityDispersionMin = 0;
+			resultQuantityDispersionMax = 0;
+		};
+		class AnimationSources: FoodAnimationSources
+		{
+		};
+		class Food
+		{
+			class FoodStages
+			{
+				class Raw
+				{
+					visual_properties[] = { 0,0,0 };
+					nutrition_properties[] = { 1,30,60,1,0,16,1,7 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Rotten
+				{
+					visual_properties[] = { -1,-1,5 };
+					nutrition_properties[] = { 10,15,10,1,0,16,1,8 };
+					cooking_properties[] = { 0,0 };
+				};
+				class Baked
+				{
+					visual_properties[] = { 0,1,1 };
+					nutrition_properties[] = { 1,150,40,1,0 };
+					cooking_properties[] = { 70,35 };
+				};
+				class Boiled
+				{
+					visual_properties[] = { 0,2,2 };
+					nutrition_properties[] = { 1,100,70,1,0 };
+					cooking_properties[] = { 105,45 };
+				};
+				class Dried
+				{
+					visual_properties[] = { 1,3,3 };
+					nutrition_properties[] = { 1,81,5,1,0 };
+					cooking_properties[] = { 70,30,80 };
+				};
+				class Burned
+				{
+					visual_properties[] = { 0,4,4 };
+					nutrition_properties[] = { 5,30,0,1,0,16,1,3 };
 					cooking_properties[] = { 100,20 };
 				};
 			};

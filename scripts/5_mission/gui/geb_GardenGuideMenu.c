@@ -1,16 +1,26 @@
+/*
+
+  CREATED BY PACKJC
+  https://github.com/PackJC/gebsplants
+  https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344
+  https://discord.com/invite/G8uSGZ8yyf
+  Contributions welcome via github
+
+*/
+
 // What the player sees while Geb's Garden Guide is unfolded on a server with the 2D map: the guide as a page on the
 // screen, the way vanilla's map screen shows the map (the cursor, the world shut out, the same keys to close it).
-// Vanilla's ActionUnfoldMap opens MENU_MAP; geb_GardenGuideMission puts this menu in the map screen's place while the
-// guide is in the hands. On servers with the 3D map no menu opens and the guide is read in the hands, as vanilla's map
-// is. The printed part of the sheet fills most of the screen with the legend's badges and habitats beside it. The mouse
-// wheel zooms the sheet round the cursor and dragging with the left button moves it, as on the map. Built in script
+// Vanilla's ActionUnfoldMap opens MENU_MAP; MissionGameplay.CreateScriptedMenu (geb_GardenGuideMission.c) puts this
+// menu in the map screen's place while the guide is in the hands. On servers with the 3D map no menu opens and the guide is read in the hands, as vanilla's map
+// is. The printed part of the sheet fills most of the screen with the legend's how-to-grow notes and key beside it. The mouse
+// wheel zooms the sheet around the cursor and dragging with the left button moves it, as on the map. Built in script
 // from the item's own textures, so there's no layout file or extra image to pack.
 class geb_GardenGuideMenu extends UIScriptedMenu
 {
 	protected static const string SHEET = "gebsplants/data/guide/gardenguide_sheet_co.paa";
 	protected static const string LEGEND = "gebsplants/data/guide/gardenguide_legend_co.paa";
 	// the printed parts of those textures (tools/guide/guidekit.py: SHEET_SIZE, SHEET_USED_H, LEGEND_USED_W and the
-	// bottom of the habitats panel in LEGEND_PANELS)
+	// bottom of the key panel in LEGEND_PANELS)
 	protected static const float SHEET_TEX = 2048;
 	protected static const float SHEET_USED_H = 1861;
 	protected static const float LEGEND_TEX_W = 512;
@@ -43,7 +53,7 @@ class geb_GardenGuideMenu extends UIScriptedMenu
 		layoutRoot = ws.CreateWidget(FrameWidgetTypeID, 0, 0, sw, sh, WidgetFlags.VISIBLE | WidgetFlags.HEXACTPOS | WidgetFlags.VEXACTPOS | WidgetFlags.HEXACTSIZE | WidgetFlags.VEXACTSIZE, ARGB(255, 255, 255, 255), 0);
 		ws.CreateWidget(ImageWidgetTypeID, 0, 0, sw, sh, WidgetFlags.VISIBLE | WidgetFlags.HEXACTPOS | WidgetFlags.VEXACTPOS | WidgetFlags.HEXACTSIZE | WidgetFlags.VEXACTSIZE | WidgetFlags.BLEND, ARGB(242, 18, 16, 12), 0, layoutRoot);
 
-		// the sheet beside the legend, as tall as the screen allows, the pair centred
+		// the sheet beside the legend, as tall as the screen allows, the pair centered
 		float margin = sh * 0.04;
 		float h = sh - 2 * margin;
 		float gap = sh * 0.02;
@@ -81,7 +91,7 @@ class geb_GardenGuideMenu extends UIScriptedMenu
 		return layoutRoot;
 	}
 
-	// the mouse wheel zooms the sheet round the point under the cursor
+	// the mouse wheel zooms the sheet around the point under the cursor
 	override bool OnMouseWheel(Widget w, int x, int y, int wheel)
 	{
 		super.OnMouseWheel(w, x, y, wheel);

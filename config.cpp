@@ -23,7 +23,7 @@ class CfgMods
 		logoSmall="gebsplants\data\logo.paa";			// icon next to mod name when description is not expanded
 		logo="gebsplants\data\logo.paa";				// logo below game menu
 		logoOver="gebsplants\data\logo_hover.paa";	// logo hovered (CfgMods reads logoOver, as mod.cpp does)
-		overview="Geb's Plants: 52 garden crops including wild ginseng for DayZ";	// keep in step with mod.cpp's overview
+		overview="Geb's Plants: 78 garden crops including wild ginseng for DayZ";	// keep in step with mod.cpp's overview
 		action="";
 		name="Geb's Plants";
 		// Without this the engine looks for gebsplants/Anims/cfg/skeletons.anim.xml
