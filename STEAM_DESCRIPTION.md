@@ -27,7 +27,7 @@ It's meant to add immersion, not to make survival easier: crops take real time t
 [*] [b]Geb's Garden Guide:[/b] a field guide to all 85 crops, printed on a folded map: when each one ripens, what one plant gives and how to grow them. Found on the shelves of farms, villages and towns.
 [*] [b]Wild ginseng ("sang"):[/b] find it in shady hardwood woods; chew, brew or dry the root, and grow more from its berries.
 [*] [b]Wild berries:[/b] pick blackberries under the oaks and beeches, blueberries under the spruces and pines, and juniper berries in the fields by the hay bales, and grow them from seed too.
-[*] [b]Server-controlled:[/b] nothing replaces vanilla. Seed packets are loot, ginseng and the wild berries join vanilla's forest-floor events, and the server writes ready-made economy files, like Gebsfish.
+[*] [b]Server-controlled:[/b] nothing replaces vanilla. Seed packets are loot, ginseng and the wild berries join the vanilla events that scatter mushrooms near players, and the server writes ready-made economy files, like Gebsfish.
 [/list]
 
 [h1]Server Setup[/h1]

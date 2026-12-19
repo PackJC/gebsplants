@@ -1,6 +1,6 @@
 name = "Geb's Plants";
 dir = "gebsplants";
-overview = "Geb's Plants: 78 garden crops including wild ginseng for DayZ";
+overview = "Geb's Plants: 85 garden crops including wild ginseng and berries for DayZ";
 credits = "Geb";
 author = "Geb";
 authorID = "0";
