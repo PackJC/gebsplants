@@ -1,8 +1,6 @@
 <h1 align="center">
   <br>
-  <img src=".github/logo.png" alt="Geb's Plants" width="500"/>
-  <br>
-  <a href="https://discord.gg/G8uSGZ8yyf" style="width:250"><img src="https://i.imgur.com/4IyA522.png" alt="Join Our Discord" width="250" style="margin-left:9%"/></a><img src="https://i.imgur.com/3rhti8A.gif" alt="Like & Favorite" width="500" style="margin-left:-10%"/>
+  <a href="https://packjc.github.io/gebsplants/"><img src=".github/logo.png" alt="Geb's Plants" width="500"></a>
   <br>
 </h1>
 
@@ -11,17 +9,20 @@
 <p align="center">
   <img alt="Mod Version" src="https://img.shields.io/badge/Mod-v2.0.1-blue?style=for-the-badge">
   <img alt="DayZ Version" src="https://img.shields.io/badge/DayZ-v1.30-teal?style=for-the-badge">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344"><img alt="Workshop Subscribers" src="https://img.shields.io/steam/subscriptions/3823623344?style=for-the-badge&color=purple&label=Workshop%20Subs"></a>
   <a href="https://packjc.github.io/gebsplants/"><img alt="Website" src="https://img.shields.io/badge/Website-Garden%20Guide-1f8a4c?style=for-the-badge"></a>
+  <a href="https://discord.gg/G8uSGZ8yyf"><img alt="Join the Discord" src="https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">
   <a href="https://packjc.github.io/gebsplants/">Website</a> •
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3823623344">Steam Workshop</a> •
   <a href="#key-features">Key Features</a> •
   <a href="#installation">Installation</a> •
-  <a href="#main-classnames">Classnames</a> •
+  <a href="#classnames">Classnames</a> •
+  <a href="CHANGELOG.md">Changelog</a> •
   <a href="#credits">Credits</a> •
-  <a href="#license">License & Terms</a> •
-  <a href='CHANGELOG.md'>Change Log</a>
+  <a href="#license">License &amp; Terms</a>
 </p>
 
 ## Information
@@ -45,21 +46,7 @@ Every crop grows from its own seed packet through four stages to ripe in a garde
 * **Wild plants**: wild American ginseng ("sang") grows on the forest floor near players, like vanilla's mushrooms, in shady hardwood coves. Chew the root, boil it into a tea or dry it to keep, or grow it from seed in a garden plot. Blackberries ripen on the brambles at the edges of the broadleaf woods, blueberries under the conifers and juniper berries in the fields, by the hay bales and straw stacks: all three are found near players like the mushrooms, and grow from seed in a garden plot too.
 * **Server-controlled by design**: seed packets are ordinary loot and wild plants join the vanilla events that scatter mushrooms near players. Add only what you want.
 * **Ready-made economy files**: on start the server writes the types for every crop, seed, packet and plant, and the wild plants' event lines, to `$profile:Gebs/mpmissions/`, like Gebsfish, and rewrites them only when the mod's version changes: each file carries the version in a stamp, so your edits stay put until then.
-* Supported languages:
-  - English
-  - Czech
-  - German
-  - Russian
-  - Polish
-  - Hungarian
-  - Italian
-  - Spanish
-  - French
-  - Chinese (Traditional and Simplified)
-  - Japanese
-  - Portuguese
-  > **Note**
-  > Although supported languages are listed above, we cannot verify complete accuracy. If you are a native speaker and notice anything wrong, please reach out to us in the Discord via a ticket to assist us in getting proper translations.
+* **Supported languages**: English, Czech, German, Russian, Polish, Hungarian, Italian, Spanish, French, Chinese (Traditional and Simplified), Japanese and Portuguese. If you're a native speaker and spot a bad translation, please tell us in the [Discord](https://discord.gg/G8uSGZ8yyf).
 
 ## Installation
 
@@ -71,7 +58,7 @@ Every crop grows from its own seed packet through four stages to ripe in a garde
 
 The [server-owner guide](https://packjc.github.io/gebsplants/#setup) walks through every step, with copy-ready XML.
 
-## Main Classnames
+## Classnames
 
 | Category | Classnames |
 | --- | --- |
@@ -82,19 +69,19 @@ The [server-owner guide](https://packjc.github.io/gebsplants/#setup) walks throu
 | Wild plants | `geb_Ginseng`, `geb_Blackberries`, `geb_Blueberries`, `geb_JuniperBerries` |
 | Garden guide | `geb_GardenGuide` |
 
-The complete searchable list of 351 public config classes is on the [project website](https://packjc.github.io/gebsplants/#classnames).
+The complete searchable list of 351 public config classes is on the [website](https://packjc.github.io/gebsplants/#classnames).
 
-## The Geb's family
+## The Geb's Family
 
 Every mod by Geb stands on its own, so a server can run the ones it wants:
 
 * [Gebsfish](https://github.com/PackJC/gebsfish) ([wiki](https://packjc.github.io/gebsfish/)): the fishing overhaul, with 94 catchable species, rods, lures, coolers, the jon boat and more
-* [Geb's Animals](https://github.com/PackJC/gebsanimals) ([website](https://packjc.github.io/gebsanimals/)): 15 wildlife species
+* [Geb's Animals](https://github.com/PackJC/gebsanimals) ([website](https://packjc.github.io/gebsanimals/)): 30 wildlife species
 * [Geb's Plants](https://github.com/PackJC/gebsplants) ([website](https://packjc.github.io/gebsplants/)) (this mod): 85 garden crops including wild ginseng and berries
 * [Geb's Mushrooms](https://github.com/PackJC/gebsmushrooms) ([website](https://packjc.github.io/gebsmushrooms/)): 69 edible, poisonous and psychedelic fungi
 * [Alien Invasion](https://github.com/PackJC/alieninvasion) ([website](https://packjc.github.io/alieninvasion/)): UFO crash sites, Little Green Men and the Montauk plasma rifle
-* [Thanksgiving](https://steamcommunity.com/sharedfiles/filedetails/?id=2886269800) (Workshop): Pilgrim clothes, turkeys and a flintlock musket for the holiday
-* [Great Smoky Mountains](https://github.com/PackJC/greatsmokymountains) ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2812533524)): a 20 x 20 km map of the Smokies at real scale
+* [Geb's Aircraft](https://github.com/PackJC/gebsaircraft) ([website](https://packjc.github.io/gebsaircraft/)): flyable planes, the Super Cub and the Bf 109, on wheels or on floats
+* [Great Smoky Mountains](https://github.com/PackJC/greatsmokymountains) ([website](https://packjc.github.io/greatsmokymountains/)): a 20 x 20 km map of the Smokies at real scale
 
 Geb's Animals, Plants and Mushrooms grew out of one mod, **Geb's Flora & Fauna**, and keep its classnames. The released Flora & Fauna had the animals and four mushrooms but no plants, so Geb's Plants only adds new items. A server that ran it should load Geb's Animals and Geb's Mushrooms to keep every item players already have, because leaving one of those out deletes its items from the server's storage at the next restart.
 
@@ -105,17 +92,16 @@ Geb's Animals, Plants and Mushrooms grew out of one mod, **Geb's Flora & Fauna**
 - [CADNav](https://www.cadnav.com/) for the opium poppy pod model, improved and rebuilt for the mod
 - The crops' textures are built from free photos on Wikimedia Commons and from vanilla DayZ's own leaf and food textures (cut out, recolored and recombined). The Commons photos are all public domain or CC0 except these, used under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/): [Corn on the cob](https://commons.wikimedia.org/wiki/File:Corn_on_the_cob.jpg) by darwin Bell, [Ears of corn](https://commons.wikimedia.org/wiki/File:Ears_of_corn_(3934435595).jpg) by normanack, [Sorghum bicolor flowerhead](https://commons.wikimedia.org/wiki/File:Sorghum_bicolor_flowerhead1_NWS_-_Flickr_-_Macleay_Grass_Man.jpg) by Harry Rose, [Leaves, Wild strawberry](https://commons.wikimedia.org/wiki/File:Leaves,_Wild_strawberry_-_Flickr_-_nekonomania.jpg) by Yoko Nekonomania, [Papaver somniferum leaf1](https://commons.wikimedia.org/wiki/File:Papaver_somniferum_leaf1_(15289790551).jpg) and [Papaver somniferum flower4](https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flower4_(15106250090).jpg) by Harry Rose, and [Poppy seed heads](https://commons.wikimedia.org/wiki/File:Poppy_seed_heads_(4824568284).jpg) by Tony Hisgett; and, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Coca (Erythroxylum coca) en Meta (Colombia) 1](https://commons.wikimedia.org/wiki/File:Coca_(Erythroxylum_coca)_en_Meta_(Colombia)_1.jpg) by Danna Guevara (the coca bush and its leaves). The third batch adds [Cayenne Peppers](https://commons.wikimedia.org/wiki/File:Cayenne_Peppers_(9353322037).jpg) by Tony Alter ([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)), [Starr 081229-0484 Saccharum officinarum](https://commons.wikimedia.org/wiki/File:Starr_081229-0484_Saccharum_officinarum.jpg) by Forest and Kim Starr ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)); and the rhubarb, buckwheat and purple sugar cane textures are built from photos under CC BY-SA, [Rheum rhabarbarum](https://commons.wikimedia.org/wiki/File:Rheum_rhabarbarum.2006-04-27.uellue.jpg) by Dieter Weber ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Fagopyrum esculentum fruit detail](https://commons.wikimedia.org/wiki/File:Fagopyrum_esculentum_fruit_detail.jpg) by Deborah Isocrono ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Fagopyrum esculentum flowers](https://commons.wikimedia.org/wiki/File:Fagopyrum_esculentum_1DS-II_3-0310.jpg) by SAplants ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Saccharum officinarum 'Pele's Smoke'](https://commons.wikimedia.org/wiki/File:Saccharum_officinarum_Peles_Smoke_1zz.jpg) by David J. Stang ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), so those textures are shared under the same license. The fourth batch adds, under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [New Lettuce](https://commons.wikimedia.org/wiki/File:New_Lettuce_(6193662526).jpg) by Dwight Sipler, [Eggplant](https://commons.wikimedia.org/wiki/File:Eggplant_(27751779984).jpg) by Karen and Brad Emerson, [Jerusalem Artichokes tubers](https://commons.wikimedia.org/wiki/File:Jerusalem_Artichokes_tubers.jpg) by Christian Guthier and [Bottle Gourd Lagenaria siceraria var. gourda](https://commons.wikimedia.org/wiki/File:Bottle_Gourd_Lagenaria_siceraria_var._gourda_%E7%93%A2%E7%AE%AA(%E3%81%B2%E3%82%87%E3%81%86%E3%81%9F%E3%82%93).jpg) by TANAKA Juuyoh; under [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/), [Starr 081031-0395 Lactuca sativa](https://commons.wikimedia.org/wiki/File:Starr-081031-0395-Lactuca_sativa-lettuce_leaf-Makawao-Maui_(24299825443).jpg) and [Starr 081031-0430 Anethum graveolens](https://commons.wikimedia.org/wiki/File:Starr-081031-0430-Anethum_graveolens-leaves-Makawao-Maui_(24631286430).jpg) by Forest and Kim Starr; under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Anethum graveolens (dill), yellow dill umbels](https://commons.wikimedia.org/wiki/File:Anethum_graveolens_(dill),_closer_view_of_yellow_dill_umbels_(SaatPilot).jpg) by Steffen Bauer; and the oat, black-eyed pea and lima bean pod textures are built from photos under CC BY-SA, [Avena sativa II](https://commons.wikimedia.org/wiki/File:Avena_sativa_II.jpg) by Andreas Trepte ([CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/)), [Black-eyed peas](https://commons.wikimedia.org/wiki/File:Black-eyed_peas.JPG) by Jud McCranie ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Phaseolus lunatus (Gousses)](https://commons.wikimedia.org/wiki/File:Phaseolus_lunatus_(Gousses).jpg) by Filo gèn' ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), so those textures are shared under the same license. The fifth batch adds, under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Closeup of Soybean Pods](https://commons.wikimedia.org/wiki/File:Closeup_of_Soybean_Pods_(10060092536).jpg) by United Soybean Board; under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [Starr 080607-7261 Apium graveolens](https://commons.wikimedia.org/wiki/File:Starr_080607-7261_Apium_graveolens.jpg), and under [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/), [Starr 070730-7897 Apium graveolens var. dulce](https://commons.wikimedia.org/wiki/File:Starr-070730-7897-Apium_graveolens_var_dulce-in_store-Foodland_Pukalani-Maui_(24864260206).jpg), by Forest and Kim Starr; under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Carum carvi (caraway), white flower umbels and feathery leaves](https://commons.wikimedia.org/wiki/File:Carum_carvi_(caraway),_closer_view_of_white_flower_umbels_and_feathery_leaves_(SaatPilot).jpg) by Steffen Bauer, [Ribes rubrum](https://commons.wikimedia.org/wiki/File:Ribes_rubrum_157983936.jpg) by Anastasiia Merkulova and [Mature Proso Millet Panicles](https://commons.wikimedia.org/wiki/File:Mature_Proso_Millet_Panicles.jpg) by Jschnable; and the celeriac, lovage, fava bean, red cabbage, gooseberry, red currant, cushaw, popcorn, muscadine, chive, parsley, basil, mint, lentil and wheat textures are built from photos under CC BY-SA, [Celeriac J2](https://commons.wikimedia.org/wiki/File:Celeriac_J2.jpg) by Jamain ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Liebstöckel](https://commons.wikimedia.org/wiki/File:Liebst%C3%B6ckel.JPG) by 4028mdk09 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Vicia faba pod (02)](https://commons.wikimedia.org/wiki/File:Vicia_faba_pod_(02).jpg) by Rasbak ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Brassica oleracea var capitata Rubyball](https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var_capitata_Rubyball.jpg) by KENPEI ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Gooseberries](https://commons.wikimedia.org/wiki/File:Gooseberries.JPG) by Pavel Leman ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Redcurrant (Ribes rubrum) fruits](https://commons.wikimedia.org/wiki/File:Redcurrant_(Ribes_rubrum)_fruits.jpg) by Ivar Leidus ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Cushaw squash at Mission Garden (Tucson)](https://commons.wikimedia.org/wiki/File:Cushaw_squash_at_Mission_Garden_(Tucson).jpg) by Joering ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Popcorn grown in garden](https://commons.wikimedia.org/wiki/File:Popcorn_grown_in_garden.jpg) by Geo Lightspeed7 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [VitisRotundifolia1](https://commons.wikimedia.org/wiki/File:VitisRotundifolia1.jpg) and [VitisRotundifolia2](https://commons.wikimedia.org/wiki/File:VitisRotundifolia2.jpg) by Douglas Goldman ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Allium schoenoprasum J1](https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_J1.JPG) by Jamain ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Petroselinum crispum 003](https://commons.wikimedia.org/wiki/File:Petroselinum_crispum_003.JPG) by H. Zell ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Ocimum basilicum leaf lighted by the left](https://commons.wikimedia.org/wiki/File:Ocimum_Basilicum_leaf_lighted_by_the_left.jpg) by BernaBotto ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Mint leaves (Mentha spicata)](https://commons.wikimedia.org/wiki/File:Mint_leaves_(Mentha_spicata).jpg) by Commonists ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Lens culinaris sl49](https://commons.wikimedia.org/wiki/File:Lens_culinaris_sl49.jpg) by Stefan.lefnaer ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Wheat ear close-up in a field, Bangladesh](https://commons.wikimedia.org/wiki/File:Wheat_ear_close-up_in_a_field_Bangladesh_02.jpg) by A S M Jobaer ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), so those textures are shared under the same license. The sixth batch's blackberry, juniper, Concord, Blaufränkisch and Riesling grape and blue agave textures are built from photos under CC BY-SA too, [AD2009Aug13 Rubus 06](https://commons.wikimedia.org/wiki/File:AD2009Aug13_Rubus_06.jpg) by Bernie ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Brombeere Rubus fruticosus 01 top](https://commons.wikimedia.org/wiki/File:Brombeere_Rubus_fruticosus_01_top.jpg) by NobbiP ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Juniperus communis 15-p.bot-junip.com-25](https://commons.wikimedia.org/wiki/File:Juniperus_communis_15-p.bot-junip.com-25.jpg) by Gilles Ayotte ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Common juniper berries (Mica B)](https://commons.wikimedia.org/wiki/File:Common_juniper_berries_(Mica_B).JPG) by Fungus Guy ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Concord grapes](https://commons.wikimedia.org/wiki/File:Concord_grapes.jpg) by Joli Rumi ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Blaufrankisch Lemberger](https://commons.wikimedia.org/wiki/File:Blaufrankisch_Lemberger.JPG) and [Blaufrankisch lemberger leaf at Red Willow](https://commons.wikimedia.org/wiki/File:Blaufrankisch_lemberger_leaf_at_Red_Willow.jpg) by Agne27 ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), [Riesling Grapes](https://commons.wikimedia.org/wiki/File:Riesling_Grapes.jpg) by Kmtextor ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Agave aff. tequilana 2019-12-13 6471](https://commons.wikimedia.org/wiki/File:Agave_aff._tequilana_2019-12-13_6471.jpg) by Salicyna ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), [Agave tequilana core](https://commons.wikimedia.org/wiki/File:Agave_tequilana_core.jpg) by Stan Shebs ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), so those textures are shared under the same license.
 
-
 ## Support
 
-If you like this project and think it has improved your server in any way, consider contributing! We are always looking for help with ideas, new models, and any monetary support that can help improve the mod. Open a ticket in the [Discord](https://discord.gg/G8uSGZ8yyf) to discuss how you can contribute, or report a bug on [GitHub](https://github.com/PackJC/gebsplants/issues).
-
+If you like Geb's Plants and think it has improved your server in any way, consider contributing! We are always looking for help with ideas, new models, and any monetary support that can help improve the mod. Open a ticket in the [Discord](https://discord.gg/G8uSGZ8yyf) to discuss how you can contribute, or report a bug on [GitHub](https://github.com/PackJC/gebsplants/issues).
 
 ## License
 
 [Attribution-NonCommercial-NoDerivatives 4.0 International](https://github.com/PackJC/gebsplants/blob/master/LICENSE)
 
 ## Usage & Terms
+
 This item is NOT authorized (strictly forbidden) for any of these conditions:
 - posting on Steam, except under the Steam account Cole.
 - hosting on any download server other than Geb's Plants current workshop download.
@@ -124,12 +110,17 @@ This item is NOT authorized (strictly forbidden) for any of these conditions:
 - to create derivative works.
 
 ## PERMISSION IS NOT GRANTED FOR THIS MOD TO BE INCLUDED IN A "SERVER PACK" or "MOD PACK" DO NOT EVEN ASK TO REPACK. NO. NOT ALLOWED.
+
 Use a Collection if you want to include this mod on your server for your users.
 
 ## Monetization
-You are hereby given monetization approval under the conditions that you follow the DayZ Server Monetization agreement and have obtained permission from Bohemia. Read more here https://www.bohemia.net/monetization
+
+You are hereby given monetization approval under the conditions that you follow the DayZ Server Monetization agreement and have obtained permission from Bohemia. Read more here: https://www.bohemia.net/monetization
 
 ## Donations
-We accept donations at https://www.paypal.com/paypalme/packjc every dollar counts and we greatly appreciate any contributions!
+
+We accept donations at https://www.paypal.com/paypalme/packjc. Every dollar counts and we greatly appreciate any contributions!
 
 ### Copyright © Smoky Mountain Software 2022-2026
+
+DayZ and Bohemia Interactive are trademarks or registered trademarks of Bohemia Interactive. This community project is not affiliated with or endorsed by Bohemia Interactive.
